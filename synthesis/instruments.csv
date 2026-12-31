@@ -1,0 +1,197 @@
+id,instrument,strategy_measure,pdf_page
+S02,"AI-mediated metacognitive strategy use (AIM-SU) checklist, 10 indicators",1,6
+S02,"AI feedback engagement scale (AI-FE), 7 items",1,6
+S02,"Metacognitive monitoring and regulation in writing (MMRW), 12 items",1,6
+S02,"Essay text-analytic indices (accuracy, lexical sophistication, cohesion)",0,6
+S04,15-item Learner Autonomy Questionnaire,1,4
+S04,Productive vocabulary test (20 cloze items),0,4
+S05,"Writing Strategies for Self-Regulated Learning Questionnaire (WSSRLQ), 39 items",1,4
+S05,"AIDUA questionnaire (GenAI acceptance), 26 items",0,5
+S08,Semi-structured interview protocol,1,9
+S08,"Participant prompts, descriptive texts, researcher field notes",1,8
+S11,Post-week-12 survey: 30 SILL/S2R Likert items (5 groups of 6) plus choice and open items,1,13
+S11,Coding of prompt types in training chat transcripts,1,14
+S14,"Self-Regulation Questionnaire (SRQ), 63 items",1,5
+S14,Semi-structured interview,1,6
+S14,English achievement test,0,5
+S14,"L2 motivation scale, 16 items",0,5
+S19,"Writing Strategies for Self-regulated Learning Questionnaire (WSSRLQ), 40 items, 6-point",1,6
+S19,"GenAI-assisted Writing Self-efficacy Questionnaire (GAIWSEQ), 15 items",0,6
+S23,"Semi-structured interview protocol (metacognitive strategy use, motivations, attitudes, experiences)",1,4
+S23,"Digital literacy scale (five dimensions, 5-point Likert)",0,4
+S25,20-item Self-regulated learning scale (7-point),1,20
+S25,Retention measurement (20-item test plus SRL-strategy scale; Appendix D self-ratings),1,21
+S25,"Perceptions survey (10 items, 10-point, two open questions)",0,23
+S25,"Semi-structured interview (18 questions, rated 1-4)",1,25
+S28,"Translanguaging Strategy Use index (5 items, 6-point frequency)",1,6
+S28,Four open-ended questions,1,7
+S28,Attitudes toward Translanguaging Practice scale (5 items),0,8
+S30,AI vocabulary-learning questionnaire (20 Likert items),0,4
+S30,Open-ended questions on AI tools and strategies,1,4
+S32,"Vocabulary learning strategies survey, 8 items, 7-point",1,9
+S32,Written reflection papers and AI artworks,1,9
+S36,Listening Comprehension Strategy Questionnaire (LCS-Q),1,4
+S36,Semi-structured interviews (n = 15),1,4
+S42,"AI-mediated VLSQ, 24 items, four dimensions, 7-point",1,8
+S43,Questionnaire: Constructivist Learning Strategies subscale (6 items) within 35-item TAM/CLT survey,1,4
+S43,Semi-structured interview (three key questions),0,5
+S45,"Writing Strategies for Self-Regulated Learning Questionnaire (WSSRLQ), 31 items, 7 scales",1,8
+S45,Semi-structured interview (about 25 minutes),1,8
+S47,Trace-based SRL measurement protocol with Mixture Markov Models and EM clustering,1,10
+S47,"Analytic essay rubric, 5 dimensions, 0-14",0,8
+S47,Learning Motivation questionnaire,0,8
+S55,"Retrospective stimulated recall in Turkish, coded with modified Swain et al. scheme",1,16
+S55,SDS-TEST four-point analytic speaking scale,0,14
+S59,"Reading comprehension pre/post test, 20 items, four sub-skills",0,7
+S59,"Interview/survey form on chatbot use, difficulties, motivation, anxiety, mental effort",1,9
+S62,"Semi-structured observation with field notes, screen recordings and chat logs",1,10
+S62,Semi-structured and stimulated-recall interviews,1,9
+S63,"Prompt coding scheme (planning, monitoring, evaluation) and feedback adoption rates from screen video",1,3
+S63,"Stimulated recall interview, about 40 minutes",1,3
+S66,"Metacognitive Writing Strategies Questionnaire (MWSQ), 18 items",1,7
+S66,Directed content analysis of AI prompt histories,1,7
+S66,"Reflective Thinking Questionnaire, four dimensions",1,7
+S66,"Pre/post argumentative essays, rubric adapted from TOEFL, 100 points",0,6
+S69,AI use and learner autonomy questionnaire,1,5
+S69,Semi-structured interview protocol,1,5
+S70,"Self-Regulated Learning Questionnaire, 35 items, seven dimensions",1,8
+S70,Focus group protocol (six groups of five),1,9
+S74,"AI-assisted L2 writing strategies scale (6 items, 5-point)",1,7
+S76,"Metacognitive Strategies Questionnaire (writing in multimedia environments), 5-point",1,8
+S76,"AI-Based Writing Self-Efficacy Questionnaire, 6 items",0,8
+S76,"Writing Anxiety Questionnaire, 22 items",0,8
+S79,"Semi-structured interviews, three per participant (about 20 min)",1,7
+S82,Participant screen recordings and chat logs,1,7
+S82,Semi-structured interview protocol,1,7
+S83,Writing strategies and AI perceptions questionnaire (19 + 15 items),1,4
+S83,Semi-structured interviews,1,3
+S89,"Adapted Strategy Inventory for Language Learning (cognitive, metacognitive, resource management)",1,4
+S89,"Researcher-developed English proficiency test (reading, vocabulary, short essay)",0,4
+S89,Biweekly reflective journals (834),1,4
+S90,"Cognitive strategy scale, 4 items, 5-point",1,5
+S90,Two single ChatGPT-use items; perceived risk scale (6 items),0,6
+S91,"Self-assessment questionnaire of 43 writing strategy descriptors (planning, composition, revision), 5-point",1,7
+S91,Focus group interview protocol,0,7
+S93,"SRL scale for human-machine collaborative environments, 21 items",1,4
+S93,"GenAI dependency questionnaire, 17 items",0,4
+S93,Behaviour sequence codes (lag sequential analysis),1,5
+S93,ESL Composition Profile,0,4
+S94,"English writing strategy survey (19 items, 3 subscales)",1,6
+S94,Generative AI experience survey (15 items),0,6
+S95,Semi-structured interview (six questions with probes),1,11
+S98,"Speaking Self-Regulation Scales (52 items, 13 categories)",1,5
+S98,Student reflection papers (one page),0,5
+S102,"Oral Self-Regulation Strategy Questionnaire (16 items, four dimensions)",1,10
+S102,3-minute impromptu dialogue (rated performance and self-correction coding),1,9
+S102,Semi-structured interviews (20-30 min),1,9
+S104,"SLA-GAI student agency questionnaire, 34 items, 10 dimensions, 6-point",1,15
+S104,"Argumentative writing tests (CET-4 prompts), content, organisation, language use",0,16
+S104,Reflective journals and semi-structured interviews,1,16
+S108,Self-regulated learning scale (6 items),1,7
+S108,AI feedback use scale (4 items),1,7
+S108,Semi-structured interview,1,6
+S111,"Metacognitive Writing Strategies Questionnaire, 25 items",1,5
+S111,"Writing test, five components, 25 points",0,5
+S112,"Feedback utilization rubric, 8 items scored 0-3",1,7
+S112,"SRLS questionnaire, 20 items",1,8
+S112,Semi-structured interviews (experimental group),1,8
+S112,"Argumentative essay rubric, total 20",0,7
+S118,Semi-structured interview (eight open-ended questions),1,6
+S119,Open-ended free listing (five revision strategies),1,6
+S119,Semi-structured interview (18-21 minutes),1,6
+S120,Metacognitive Awareness Inventory (52 items),1,4
+S120,"Student questionnaire (31 items: perceptions, practices, satisfaction)",0,4
+S120,Self-study logs with chat logs,1,4
+S120,Semi-structured interviews (n=14),1,5
+S127,"Q-set of 45 statements, forced distribution -5 to +5",0,4
+S127,"Retrospective semi-structured interviews (Mandarin, 20-30 min)",1,6
+S128,12-question online survey,1,5
+S129,"Writing Strategies for Self-Regulated Learning Questionnaire (WSSRLQ), Turkish",1,7
+S138,Semi-structured interview (two questions),1,6
+S139,Learning strategies scales (deep and surface),1,9
+S139,Epistemic beliefs and conceptions of learning scales,0,8
+S139,Semi-structured interviews,1,7
+S140,"Semi-structured interviews (24 students, 6 instructors, in Arabic)",1,5
+S140,"Student writing artefacts (three drafts, AI feedback screenshots/logs)",1,5
+S140,Classroom observations (8 sessions),1,5
+S141,"Semi-structured interviews (pre, mid, post), weekly journals, stimulated recall with logs and screenshots",1,8
+S141,"Draft-log comparison coding (accepted, partially revised, rejected)",1,10
+S141,Writer's block screening questionnaire,0,7
+S144,"Written interview, three open-ended questions",1,7
+S145,48-item communication strategy questionnaire (16 subscales: 4 strategies x 4 conditions),1,5
+S145,Screen-recorded non-participant observation with deductive coding,1,6
+S147,Screen recordings of Grammarly revision with engagement coding scheme,1,9
+S147,Stimulated recall interviews,1,8
+S148,"AI-supported SRL questionnaire, 30 items reduced to 21 in three factors",1,7
+S148,Semi-structured interview guide,1,7
+S151,"Learner Autonomy Questionnaire (16 items, 5 dimensions incl. self-regulation)",1,7
+S151,Student reflection report,1,8
+S151,Parallel-form English achievement tests,0,7
+S154,Semi-structured small-group interview protocol,1,5
+S158,Three-level coding scheme of human-AI interaction behaviours,1,6
+S158,"Semi-structured interview, three main questions",1,5
+S158,IELTS-format writing tasks scored on IELTS criteria (initial drafts),0,5
+S161,"Weekly strategy logs (prediction, inference, summarization frequency)",1,2
+S161,Semi-structured interviews,1,13
+S161,Pre/post listening test,0,8
+S163,"Oral Communication Strategy Inventory, speaking part (32 items)",1,9
+S163,Written reflections (three prompts),1,10
+S171,Strategy survey (20 items),1,5
+S171,AI writing-use survey (7 items),0,6
+S174,"Writing rubric: content, organisation, vocabulary, sentence skills (1-10)",0,9
+S174,Screen recordings of revision,1,9
+S174,Semi-structured interviews (18 cases),1,9
+S176,Prompt coding scheme (6 categories),1,5
+S176,"Expert translation rating (4 dimensions, 100 points)",0,7
+S176,"Post-task questionnaire (7 Likert, 2 open items)",0,7
+S180,"Screen recordings of 20-minute writing tasks (pre, post, delayed)",1,8
+S180,Stimulated-recall interviews (pre and post),1,8
+S181,Revision Engagement Metric (REM),1,12
+S181,Interview Protocol (12 prompts) and reflective journals,1,13
+S181,Feedback Efficacy Perception Scale,0,13
+S182,Semi-structured interview (4 questions),1,4
+S182,Narrative frame (4 blanks),1,4
+S184,Writing Strategies for Self-Regulated Learning Scale (40 items),1,4
+S184,L2 Writing Student AI Literacy Scale (22 items),0,4
+S184,Semi-structured interview (17 questions),1,5
+S186,"Reflective journals (Google Form, three rounds)",1,5
+S186,In-depth phone interviews (40-50 minutes),1,6
+S187,Semi-structured interview protocol,1,8
+S187,Second Language Writing Anxiety Inventory (SLWAI),0,7
+S190,Coding of oral communication strategies in debate transcripts,1,9
+S190,Posttest structured debate task,1,9
+S190,"Discourse marker coding scheme (24 markers, two categories)",0,9
+S192,"Self-efficacy scale (5 items stated, 4 listed)",0,2
+S192,AI dependence scale Q5-Q7,0,2
+S192,Single items Q10 (rule-learning purpose) and Q11 (regression concern),1,3
+S194,"Learning diaries, written reflection, semi-structured interview",1,5
+S196,"Digital Critical Thinking Scale (adapted), 20 items, four subscales",1,4
+S196,Structured reflection sheet and open-ended prompt,1,5
+S196,Timed academic essay with analytic rubric (0-20),0,4
+S199,Semi-structured interviews (12 experimental learners),1,5
+S199,"TOEIC Listening Comprehension Subscale, two parallel forms",0,5
+S199,"Foreign Language Listening Anxiety Scale, 33 items",0,5
+S202,Think-aloud protocols coded for substantive or perfunctory engagement,1,10
+S202,Response accuracy coding of first and revised drafts,1,8
+S204,"44-item questionnaire: items 1-35 from SILL, items 36-44 AI-integrated strategies; 5-point frequency",1,3
+S206,Emotion Regulation Questionnaire,1,10
+S209,"Open-ended reflection questionnaire (5 prompts, Google Forms)",1,7
+S210,Semi-structured interview,1,7
+S217,35-item multiple-choice C1 vocabulary test (pre/post),0,6
+S217,Semi-structured focus-group protocol,1,6
+S221,"Self-Regulated Writing Strategies Questionnaire (29 items, 8 dimensions)",1,5
+S221,Semi-structured phone interview,1,6
+S230,"Self-regulation questionnaire, 24 items, six dimensions",1,10
+S230,Business English vocabulary pre-test and post-test,0,8
+S230,Semi-open interview (six questions),0,10
+S233,Writing process activity log,1,3
+S233,CEFR 6-point writing scale with adapted rubric,0,3
+S235,Semi-structured learner interviews (two each),1,7
+S235,Artifact analysis with AI Audit Trail log,1,8
+S235,Teacher perception questionnaire,0,8
+S238,GenAI interaction logs coded for quantity and six prompt functions,1,10
+S238,Stimulated recall interview protocol,1,9
+S239,State-based need satisfaction/frustration and emotional engagement survey (24 items),0,6
+S239,Open-ended post-activity feedback,1,7
+S240,Semi-structured interview,1,5
+S242,Drawing task with written narrative,1,6

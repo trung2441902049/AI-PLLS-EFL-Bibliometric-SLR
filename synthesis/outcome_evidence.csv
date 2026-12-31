@@ -1,0 +1,620 @@
+id,link,direction,source,location,AI_at_assessment,delay
+S02,strategy_assessed_outcome,positive,assessed_performance,"p.8, Section 6; Table 3, H1a-c (p.8)",unclear,no
+S02,strategy_assessed_outcome,positive,assessed_performance,"p.7, Table 3, H2a-c",unclear,no
+S02,strategy_assessed_outcome,positive,assessed_performance,"p.8, Table 3, H5a-c",unclear,no
+S02,correlate_of_strategy,positive,self_report,"p.7, Table 3, H3-H4",not_applicable,not_applicable
+S02,correlate_of_strategy,positive,self_report,"p.7, Table 3, H8-H9",not_applicable,not_applicable
+S02,strategy_assessed_outcome,positive,assessed_performance,"p.7, Table 3, H6a-H7c (p.8)",unclear,no
+S04,strategy_use,descriptive,self_report,"p.7, Table 3",not_applicable,not_applicable
+S04,strategy_use,descriptive,self_report,"p.7, Table 3",not_applicable,not_applicable
+S04,ai_assessed_outcome,positive,assessed_performance,"p.6, Table 2",unclear,no
+S05,strategy_use,descriptive,self_report,"p.6, Table 1",not_applicable,not_applicable
+S05,strategy_use,descriptive,self_report,"p.8, Table 3; section 5.1",not_applicable,not_applicable
+S05,strategy_use,descriptive,self_report,"p.8, Table 4",not_applicable,not_applicable
+S05,correlate_of_strategy,positive,self_report,"p.8, Table 5",not_applicable,not_applicable
+S05,correlate_of_strategy,positive,self_report,"p.8, Table 5",not_applicable,not_applicable
+S05,correlate_of_strategy,no_clear_difference,self_report,"p.8, Table 5",not_applicable,not_applicable
+S08,ai_to_strategy,positive,participant_account,"p.14, 4.2.3",not_applicable,not_applicable
+S08,strategy_use,descriptive,observed_behaviour,"p.14, 4.2.2",with_ai,not_applicable
+S08,strategy_use,descriptive,participant_account,"p.14, 4.2.3",not_applicable,not_applicable
+S08,strategy_perceived_benefit,positive,participant_account,"p.16, Discussion",not_applicable,not_applicable
+S08,perceived_benefit_only,positive,participant_account,"p.13, 4.2.1; Table 1",not_applicable,not_applicable
+S08,strategy_perceived_benefit,positive,participant_account,"p.14, 4.2.3",not_applicable,not_applicable
+S11,strategy_use,descriptive,observed_behaviour,"p.17, Table 6",with_ai,not_applicable
+S11,strategy_use,descriptive,observed_behaviour,"p.17, Table 7",with_ai,not_applicable
+S11,strategy_perceived_benefit,positive,self_report,"p.21, Table 12",not_applicable,not_applicable
+S11,strategy_perceived_benefit,descriptive,self_report,"p.22, Table 13",not_applicable,not_applicable
+S11,perceived_benefit_only,negative,self_report,"p.19, Table 9",not_applicable,not_applicable
+S11,strategy_use,descriptive,observed_behaviour,"p.23, Discussion; Table 7 p. 17",with_ai,not_applicable
+S11,strategy_perceived_benefit,mixed,self_report,"p.18, Table 8",not_applicable,not_applicable
+S14,strategy_use,descriptive,participant_account,"p.9, section 4.2.6",not_applicable,not_applicable
+S14,ai_to_strategy,positive,self_report,"p.7, Tables 1-2; section 4.1",not_applicable,no
+S14,ai_to_strategy,positive,participant_account,"p.9, section 4.2.6",not_applicable,not_applicable
+S14,ai_assessed_outcome,positive,assessed_performance,"p.7, Tables 1-2",unclear,no
+S14,perceived_benefit_only,positive,participant_account,"p.8, section 4.2.4",not_applicable,not_applicable
+S19,correlate_of_strategy,positive,self_report,"p.8, Table 4; section 4.3",not_applicable,not_applicable
+S19,correlate_of_strategy,positive,self_report,"p.9, Table 4",not_applicable,not_applicable
+S19,correlate_of_strategy,positive,self_report,"p.7, Table 1",not_applicable,not_applicable
+S19,strategy_use,descriptive,self_report,"p.7, Table 1",not_applicable,not_applicable
+S19,correlate_of_strategy,mixed,self_report,"p.11, Table 4; section 5.2",not_applicable,not_applicable
+S21,perceived_benefit_only,no_clear_difference,self_report,"p.15, Section 4.1",not_applicable,no
+S21,perceived_benefit_only,no_clear_difference,self_report,"p.15, Section 4.1",not_applicable,no
+S23,strategy_use,mixed,participant_account,"p.6, RQ2 Theme 1",not_applicable,not_applicable
+S23,correlate_of_strategy,mixed,participant_account,"p.7, Theme 2 Monitoring strategy",not_applicable,not_applicable
+S23,ai_to_strategy,positive,participant_account,"p.8, Theme 3 Evaluation strategy",not_applicable,not_applicable
+S23,ai_to_strategy,negative,participant_account,"p.7, Theme 3 Evaluation strategy",not_applicable,not_applicable
+S23,strategy_perceived_benefit,positive,participant_account,"p.7, Theme 1 Planning strategy",not_applicable,not_applicable
+S24,correlate_of_strategy,mixed,self_report,"p.10, Table 3",not_applicable,not_applicable
+S24,correlate_of_strategy,mixed,self_report,"p.11, Table 4",not_applicable,not_applicable
+S24,strategy_use,descriptive,self_report,"p.9, Table 2",not_applicable,not_applicable
+S25,ai_to_strategy,positive,self_report,"p.28, Table 1",not_applicable,no
+S25,strategy_use,descriptive,self_report,"p.47, Appendix C",not_applicable,no
+S25,strategy_use,descriptive,participant_account,"p.34, Theme 2",not_applicable,not_applicable
+S25,strategy_perceived_benefit,negative,participant_account,"p.34, Theme 1",not_applicable,not_applicable
+S25,strategy_assessed_outcome,positive,assessed_performance,"p.36, Synthesis 29.6",unclear,not_applicable
+S25,ai_assessed_outcome,positive,assessed_performance,"p.29, Table 1",unclear,no
+S26,strategy_assessed_outcome,positive,assessed_performance,"p.14, Table 2",unclear,no
+S26,correlate_of_strategy,positive,self_report,"p.14, Table 2",not_applicable,not_applicable
+S28,strategy_use,descriptive,self_report,"p.7, Table 1",not_applicable,not_applicable
+S28,strategy_perceived_benefit,positive,participant_account,"p.9, Findings RQ3",not_applicable,not_applicable
+S28,strategy_perceived_benefit,positive,participant_account,"p.9, Findings RQ3",not_applicable,not_applicable
+S28,correlate_of_strategy,positive,self_report,"p.8, Tables 2-3",not_applicable,not_applicable
+S28,correlate_of_strategy,no_clear_difference,self_report,"p.8, Table 3",not_applicable,not_applicable
+S28,strategy_perceived_benefit,positive,self_report,"p.7, Table 1",not_applicable,not_applicable
+S29,perceived_benefit_only,mixed,self_report,"p.6, Results, Fig. 2",not_applicable,not_applicable
+S30,strategy_use,descriptive,participant_account,"p.7, Abstract; Table 4",not_applicable,not_applicable
+S30,perceived_benefit_only,mixed,self_report,"p.8, Table 6",not_applicable,not_applicable
+S30,perceived_benefit_only,no_clear_difference,self_report,"p.9, Tables 7-9",not_applicable,not_applicable
+S31,strategy_use,descriptive,participant_account,"p.8, Table 1; section 4.3",not_applicable,not_applicable
+S31,perceived_benefit_only,mixed,participant_account,"p.19, Section 5.5",not_applicable,not_applicable
+S32,strategy_use,descriptive,self_report,"p.11, Section 4.1; Table 2",not_applicable,not_applicable
+S32,strategy_use,descriptive,self_report,"p.12, Section 4.1",not_applicable,not_applicable
+S32,strategy_use,descriptive,participant_account,"p.20, Section 5.2",not_applicable,not_applicable
+S32,strategy_perceived_benefit,positive,participant_account,"p.14, Section 4.2.1",not_applicable,not_applicable
+S32,ai_to_strategy,positive,self_report,"p.11, Section 4.1",not_applicable,not_applicable
+S32,strategy_perceived_benefit,positive,participant_account,"p.12, Section 4.1",not_applicable,not_applicable
+S32,strategy_behaviour,descriptive,observed_behaviour,"p.17, Section 4.2.2; Figures 2-7",with_ai,not_applicable
+S34,correlate_of_strategy,positive,self_report,"p.7, Table 6",not_applicable,not_applicable
+S34,correlate_of_strategy,positive,self_report,"p.7, Table 6",not_applicable,not_applicable
+S35,ai_assessed_outcome,positive,assessed_performance,"p.9, Table 4",unclear,no
+S35,ai_assessed_outcome,positive,assessed_performance,"p.9, Table 6",unclear,no
+S35,perceived_benefit_only,positive,participant_account,"p.10, Section 4.6",not_applicable,not_applicable
+S36,strategy_use,descriptive,participant_account,"p.9, Section 4.2.3.2",not_applicable,not_applicable
+S36,strategy_assessed_outcome,positive,assessed_performance,"p.5, Table 6",unclear,no
+S36,correlate_of_strategy,positive,self_report,"p.5, Table 6",not_applicable,not_applicable
+S36,strategy_assessed_outcome,mixed,assessed_performance,"p.5, Table 6",unclear,no
+S36,strategy_perceived_benefit,mixed,participant_account,"p.8, Sections 4.2.3.1 and 4.2.3.2 (pp.8-9)",not_applicable,not_applicable
+S39,perceived_benefit_only,positive,self_report,"p.17, Table 9",not_applicable,no
+S40,ai_to_strategy,mixed,self_report,"p.11, SRL Strategies; Table 6",not_applicable,not_applicable
+S40,ai_assessed_outcome,mixed,assessed_performance,"p.12, Tables 3-4",unclear,no
+S41,ai_assessed_outcome,positive,assessed_performance,"p.15, Tables 2-3",unclear,no
+S41,perceived_benefit_only,positive,participant_account,"p.21, Qualitative Analysis",not_applicable,not_applicable
+S42,strategy_use,descriptive,self_report,"p.9, Table 1",not_applicable,not_applicable
+S42,strategy_use,descriptive,self_report,"p.13, Tables 6-7",not_applicable,not_applicable
+S42,correlate_of_strategy,positive,self_report,"p.15, Table 9",not_applicable,not_applicable
+S42,strategy_assessed_outcome,positive,self_report,"p.15, Table 9",unclear,no
+S42,correlate_of_strategy,no_clear_difference,self_report,"p.15, Table 9",not_applicable,not_applicable
+S43,strategy_use,descriptive,self_report,"p.7, Table 5",not_applicable,not_applicable
+S43,strategy_perceived_benefit,negative,participant_account,"p.9, 4.2",not_applicable,not_applicable
+S43,perceived_benefit_only,positive,participant_account,"p.9, 4.2",not_applicable,not_applicable
+S43,perceived_benefit_only,mixed,self_report,"p.6, Table 3",not_applicable,not_applicable
+S43,perceived_benefit_only,negative,participant_account,"p.9, Section 4.2; Table 6 (p.8)",not_applicable,not_applicable
+S43,perceived_benefit_only,positive,participant_account,"p.9, Section 4.2; Table 6 (p.8)",not_applicable,not_applicable
+S45,ai_to_strategy,positive,self_report,"p.10, Table 2; section 4.1.3",not_applicable,no
+S45,ai_to_strategy,positive,self_report,"p.10, Table 4",not_applicable,no
+S45,ai_to_strategy,no_clear_difference,self_report,"p.10, Table 2 (p9); section 4.1.3",not_applicable,no
+S45,ai_to_strategy,negative,self_report,"p.9, Tables 2-3",not_applicable,no
+S45,ai_to_strategy,descriptive,participant_account,"p.11, Section 4.2.2",not_applicable,not_applicable
+S45,strategy_perceived_benefit,positive,participant_account,"p.11, Sections 4.2.1-4.2.2",not_applicable,not_applicable
+S47,ai_to_strategy,mixed,observed_behaviour,"p.15, Table 3",with_ai,no
+S47,correlate_of_strategy,positive,observed_behaviour,"p.13, Section 4.2",unclear,not_applicable
+S47,correlate_of_strategy,no_clear_difference,observed_behaviour,"p.15, Section 4.2; Table 2",unclear,not_applicable
+S47,strategy_assessed_outcome,no_clear_difference,assessed_performance,"p.16, Section 4.3",unclear,no
+S47,strategy_assessed_outcome,mixed,assessed_performance,"p.17, Section 4.3; Figure 6",with_ai,no
+S47,ai_assessed_outcome,positive,assessed_performance,"p.16, Section 4.3; Table 4",with_ai,no
+S48,ai_assessed_outcome,positive,assessed_performance,"p.20, Tables 1 and 3",unclear,no
+S48,perceived_benefit_only,negative,participant_account,"p.26, Section 4.2.3",not_applicable,not_applicable
+S55,strategy_use,descriptive,participant_account,"p.21, Table 6",not_applicable,not_applicable
+S55,strategy_assessed_outcome,positive,assessed_performance,"p.21, Table 6",with_ai,no
+S55,strategy_assessed_outcome,positive,assessed_performance,"p.23, Table 6",with_ai,no
+S55,strategy_assessed_outcome,mixed,assessed_performance,"p.24, Table 7",with_ai,no
+S56,ai_to_strategy,positive,self_report,"p.14, Tables 6-7",not_applicable,no
+S56,ai_assessed_outcome,positive,assessed_performance,"p.13, Table 4",unclear,no
+S58,correlate_of_strategy,positive,self_report,"p.10, Table 4",not_applicable,not_applicable
+S58,correlate_of_strategy,positive,self_report,"p.10, Table 4",not_applicable,not_applicable
+S59,strategy_use,descriptive,self_report,"p.15, Qualitative Results",not_applicable,not_applicable
+S59,ai_assessed_outcome,no_clear_difference,assessed_performance,"p.11, Table 4",unclear,no
+S59,ai_assessed_outcome,mixed,assessed_performance,"p.13, Tables 6-7",unclear,no
+S59,perceived_benefit_only,positive,self_report,"p.15, Qualitative Results, pp.15-16",not_applicable,not_applicable
+S59,ai_assessed_outcome,mixed,assessed_performance,"p.13, Tables 8-11, pp.13-14",unclear,no
+S62,strategy_use,descriptive,participant_account,"p.22, Findings; Figure 12; Conclusion",not_applicable,not_applicable
+S62,strategy_behaviour,descriptive,observed_behaviour,"p.15, Strategy 3-1",with_ai,no
+S62,strategy_perceived_benefit,positive,participant_account,"p.17, Strategy 4-2",not_applicable,not_applicable
+S62,strategy_use,negative,participant_account,"p.14, Strategy 2-2",not_applicable,not_applicable
+S62,strategy_behaviour,mixed,participant_account,"p.18, Strategy 1-3",not_applicable,not_applicable
+S62,strategy_perceived_benefit,positive,participant_account,"p.18, Strategy 1-2",not_applicable,not_applicable
+S63,correlate_of_strategy,descriptive,observed_behaviour,"p.4, Table 2",with_ai,no
+S63,correlate_of_strategy,mixed,observed_behaviour,"p.5, Table 3",with_ai,no
+S63,strategy_use,descriptive,participant_account,"p.6, Section 3.3.3",not_applicable,not_applicable
+S63,strategy_perceived_benefit,positive,participant_account,"p.5, Section 3.3.1",not_applicable,not_applicable
+S64,perceived_benefit_only,descriptive,self_report,"p.7, Section 4.2, Table 2",not_applicable,not_applicable
+S65,strategy_use,descriptive,self_report,"p.23, Table 4",not_applicable,not_applicable
+S65,strategy_use,descriptive,self_report,"p.24, Table 5",not_applicable,not_applicable
+S66,ai_to_strategy,positive,self_report,"p.11, Table 4",not_applicable,no
+S66,ai_to_strategy,no_clear_difference,self_report,"p.11, Table 4",not_applicable,no
+S66,strategy_use,descriptive,observed_behaviour,"p.11, Table 5",with_ai,no
+S66,ai_assessed_outcome,positive,assessed_performance,"p.10, Table 2",without_ai,no
+S66,ai_to_strategy,mixed,self_report,"p.12, Table 6",not_applicable,no
+S66,strategy_use,negative,observed_behaviour,"p.15, Discussion",with_ai,no
+S67,ai_to_strategy,no_clear_difference,self_report,"p.8, section 5.3; Table 3",not_applicable,no
+S67,ai_assessed_outcome,positive,assessed_performance,"p.8, section 5.2",unclear,no
+S68,perceived_benefit_only,positive,self_report,"p.9, Table 4",not_applicable,not_applicable
+S69,ai_to_strategy,negative,self_report,"p.7, Tables 4-5",not_applicable,not_applicable
+S69,strategy_use,descriptive,self_report,"p.6, Section 4.1",not_applicable,not_applicable
+S69,strategy_use,descriptive,participant_account,"p.8, Section 4.3",not_applicable,not_applicable
+S69,ai_to_strategy,negative,self_report,"p.6, Table 3",not_applicable,not_applicable
+S69,ai_to_strategy,negative,self_report,"p.6, Section 4.1",not_applicable,not_applicable
+S69,perceived_benefit_only,negative,self_report,"p.7, Table 5",not_applicable,not_applicable
+S69,strategy_perceived_benefit,negative,participant_account,"p.8, Section 4.3",not_applicable,not_applicable
+S70,strategy_use,descriptive,participant_account,"p.13, Strategies section",not_applicable,not_applicable
+S70,strategy_use,descriptive,self_report,"p.22, Appendix A",not_applicable,not_applicable
+S70,strategy_use,mixed,self_report,"p.10, Results; Appendix A, F",not_applicable,not_applicable
+S70,perceived_benefit_only,positive,self_report,"p.11, Table 1",not_applicable,not_applicable
+S70,perceived_benefit_only,negative,participant_account,"p.12, Constraints section",not_applicable,not_applicable
+S71,ai_assessed_outcome,negative,observed_behaviour,"p.6, Table 6",unclear,not_applicable
+S72,perceived_benefit_only,positive,self_report,"p.9, Table 5",not_applicable,not_applicable
+S73,ai_to_strategy,positive,self_report,"p.8, Table 3",not_applicable,no
+S73,ai_assessed_outcome,positive,assessed_performance,"p.8, Table 3",unclear,no
+S74,strategy_use,descriptive,self_report,"p.8, Table 2",not_applicable,not_applicable
+S74,correlate_of_strategy,positive,self_report,"p.11, Table 5, H1",not_applicable,not_applicable
+S74,correlate_of_strategy,positive,self_report,"p.11, Table 5, H2-H3",not_applicable,not_applicable
+S74,correlate_of_strategy,mixed,self_report,"p.10, Table 3",not_applicable,not_applicable
+S76,correlate_of_strategy,negative,self_report,"p.11, Table 4; section 4.4",not_applicable,not_applicable
+S76,correlate_of_strategy,positive,self_report,"p.12, Table 4",not_applicable,not_applicable
+S76,correlate_of_strategy,no_clear_difference,self_report,"p.12, Table 4",not_applicable,not_applicable
+S76,correlate_of_strategy,mixed,self_report,"p.10, Table 2",not_applicable,not_applicable
+S76,strategy_use,descriptive,self_report,"p.9, Table 1",not_applicable,not_applicable
+S77,perceived_benefit_only,positive,self_report,"p.9, Table 5",not_applicable,not_applicable
+S79,strategy_use,descriptive,participant_account,"p.11, Think and Search theme",not_applicable,not_applicable
+S79,ai_to_strategy,positive,participant_account,"p.10, Participant 19",not_applicable,not_applicable
+S79,strategy_perceived_benefit,positive,participant_account,"p.12, Participant 33",not_applicable,not_applicable
+S79,strategy_use,descriptive,participant_account,"p.14, Limitations theme",not_applicable,not_applicable
+S79,perceived_benefit_only,negative,participant_account,"p.14, Participant 31",not_applicable,not_applicable
+S79,strategy_perceived_benefit,positive,participant_account,"p.13, Participant 20",not_applicable,not_applicable
+S79,strategy_perceived_benefit,positive,participant_account,"p.11, Participant 11; tone account p.12",not_applicable,not_applicable
+S80,correlate_of_strategy,descriptive,observed_behaviour,"p.8, Table 5",with_ai,not_applicable
+S81,ai_to_strategy,positive,self_report,"p.11, Table 3",not_applicable,no
+S81,strategy_assessed_outcome,positive,assessed_performance,"p.13, Section 4.3.1",unclear,no
+S81,ai_assessed_outcome,positive,assessed_performance,"p.10, Table 2",unclear,no
+S82,strategy_use,descriptive,participant_account,"p.9, Section 4.1",not_applicable,not_applicable
+S82,strategy_perceived_benefit,positive,participant_account,"p.12, Section 4.2.1",not_applicable,not_applicable
+S82,strategy_perceived_benefit,positive,participant_account,"p.13, Section 4.2.1",not_applicable,not_applicable
+S82,strategy_perceived_benefit,negative,participant_account,"p.13, Section 4.2.2",not_applicable,not_applicable
+S82,strategy_perceived_benefit,positive,participant_account,"p.12, Section 4.2.1",not_applicable,not_applicable
+S83,strategy_use,descriptive,self_report,"p.5, Table 3",not_applicable,not_applicable
+S83,strategy_use,descriptive,self_report,"p.5, Section 4.1",not_applicable,not_applicable
+S83,perceived_benefit_only,positive,self_report,"p.7, Discussion; Table 3",not_applicable,not_applicable
+S83,perceived_benefit_only,mixed,self_report,"p.6, Section 4.1",not_applicable,not_applicable
+S83,strategy_perceived_benefit,positive,participant_account,"p.6, Section 4.2",not_applicable,not_applicable
+S83,strategy_perceived_benefit,positive,participant_account,"p.6, Section 4.2",not_applicable,not_applicable
+S84,ai_to_strategy,positive,self_report,"p.12, Table 8",not_applicable,not_applicable
+S84,ai_to_strategy,no_clear_difference,self_report,"p.1, Abstract; Table 8 p.12",not_applicable,not_applicable
+S86,ai_to_strategy,no_clear_difference,self_report,"p.10, Table 7",not_applicable,no
+S86,strategy_use,descriptive,participant_account,"p.11, Section 4.3",not_applicable,not_applicable
+S86,strategy_use,descriptive,participant_account,"p.11, Section 4.4",not_applicable,not_applicable
+S86,ai_assessed_outcome,positive,assessed_performance,"p.10, Tables 6-7",unclear,no
+S86,perceived_benefit_only,mixed,participant_account,"p.10, Table 8",not_applicable,not_applicable
+S87,strategy_perceived_benefit,positive,self_report,"p.9, Tables 6-7 (text)",not_applicable,not_applicable
+S87,correlate_of_strategy,negative,self_report,"p.9, Table 6 (text)",not_applicable,not_applicable
+S88,strategy_assessed_outcome,positive,assessed_performance,"p.6, Table 3",unclear,no
+S88,strategy_assessed_outcome,positive,assessed_performance,"p.7, Table 4",unclear,no
+S88,ai_to_strategy,positive,self_report,"p.7, Table 6",not_applicable,not_applicable
+S88,ai_assessed_outcome,mixed,assessed_performance,"p.8, Table 7",unclear,no
+S88,strategy_use,descriptive,self_report,"p.6, Table 2",not_applicable,not_applicable
+S88,correlate_of_strategy,mixed,self_report,"p.7, Table 5",not_applicable,not_applicable
+S88,strategy_assessed_outcome,mixed,assessed_performance,"p.7, Predictive Power of SRWS on Writing Performance",unclear,no
+S89,ai_to_strategy,positive,self_report,"p.6, Tables 4-5",not_applicable,not_applicable
+S89,ai_to_strategy,positive,self_report,"p.6, Tables 4-5",not_applicable,not_applicable
+S89,ai_to_strategy,positive,self_report,"p.6, Tables 4-5",not_applicable,not_applicable
+S89,ai_assessed_outcome,positive,assessed_performance,"p.6, Tables 4-5",unclear,no
+S89,strategy_perceived_benefit,positive,participant_account,"p.8, Theme 3",not_applicable,not_applicable
+S89,strategy_use,negative,participant_account,"p.7, Theme 1",not_applicable,not_applicable
+S89,strategy_perceived_benefit,negative,participant_account,"p.8, Themes 2 and 3",not_applicable,not_applicable
+S90,strategy_use,descriptive,self_report,"p.7, Table 2",not_applicable,not_applicable
+S90,correlate_of_strategy,no_clear_difference,self_report,"p.8, Table 3",not_applicable,not_applicable
+S90,correlate_of_strategy,no_clear_difference,self_report,"p.9, Table 4",not_applicable,not_applicable
+S90,correlate_of_strategy,negative,self_report,"p.9, Section 5.5",not_applicable,not_applicable
+S91,ai_to_strategy,positive,self_report,"p.9, Section 4.3",not_applicable,not_applicable
+S91,ai_to_strategy,positive,self_report,"p.13, Section 5.1",not_applicable,not_applicable
+S91,ai_to_strategy,mixed,self_report,"p.10, Figure 2 (text)",not_applicable,not_applicable
+S91,strategy_use,descriptive,participant_account,"p.11, Tables 3-4",not_applicable,not_applicable
+S91,perceived_benefit_only,negative,participant_account,"p.12, Section 4.4",not_applicable,not_applicable
+S91,perceived_benefit_only,positive,participant_account,"p.11, Section 4.4, Table 3",not_applicable,not_applicable
+S92,perceived_benefit_only,positive,self_report,"p.3, Section 3.1",not_applicable,not_applicable
+S93,ai_to_strategy,mixed,self_report,"p.6, Tables 1, 3",not_applicable,yes
+S93,ai_to_strategy,positive,self_report,"p.7, Table 1; section 4.1",not_applicable,yes
+S93,ai_to_strategy,no_clear_difference,observed_behaviour,"p.8, Table 5",with_ai,no
+S93,ai_assessed_outcome,no_clear_difference,assessed_performance,"p.7, Tables 2, 4",without_ai,yes
+S93,ai_to_strategy,positive,self_report,"p.6, Section 4.1; Table 3",not_applicable,yes
+S94,ai_to_strategy,positive,self_report,"p.6, Study Results; Table 2",not_applicable,no
+S94,ai_to_strategy,positive,self_report,"p.6, Study Results; Table 2",not_applicable,no
+S94,ai_to_strategy,no_clear_difference,self_report,"p.6, Study Results; Table 2",not_applicable,no
+S94,perceived_benefit_only,no_clear_difference,self_report,"p.6, Study Results; Table 2",not_applicable,no
+S94,strategy_use,descriptive,self_report,"p.1, Abstract",not_applicable,not_applicable
+S95,strategy_use,descriptive,participant_account,"p.16, Table 1",not_applicable,not_applicable
+S95,ai_to_strategy,positive,participant_account,"p.25, Table 4, Participant 23",not_applicable,not_applicable
+S95,perceived_benefit_only,positive,participant_account,"p.16, Section 4.1",not_applicable,not_applicable
+S95,ai_to_strategy,positive,participant_account,"p.16, Table 1",not_applicable,not_applicable
+S95,ai_to_strategy,positive,participant_account,"p.25, Table 4, Participants 17 and 1",not_applicable,not_applicable
+S95,strategy_perceived_benefit,positive,participant_account,"p.20, Table 2, Participant 9",not_applicable,not_applicable
+S97,strategy_use,descriptive,participant_account,"p.6, Section 5.1",not_applicable,not_applicable
+S97,strategy_use,descriptive,participant_account,"p.9, Section 5.2.1",not_applicable,not_applicable
+S97,perceived_benefit_only,negative,participant_account,"p.10, Section 5.2.4",not_applicable,not_applicable
+S97,perceived_benefit_only,descriptive,observed_behaviour,"p.11, Section 5.3.2",not_applicable,not_applicable
+S97,strategy_perceived_benefit,positive,participant_account,"p.7, Sections 5.1.2 to 5.1.5 (pp.7-8)",not_applicable,not_applicable
+S98,ai_to_strategy,positive,self_report,"p.8, Table 2",not_applicable,no
+S98,ai_to_strategy,mixed,self_report,"p.9, Table 2",not_applicable,no
+S98,strategy_assessed_outcome,positive,assessed_performance,"p.8, Table 1",unclear,no
+S98,ai_assessed_outcome,positive,assessed_performance,"p.9, Table 4",unclear,no
+S98,ai_assessed_outcome,no_clear_difference,assessed_performance,"p.9, Section 4.1",unclear,no
+S99,ai_to_strategy,positive,self_report,"p.10, section 4.2; Table 9",not_applicable,not_applicable
+S99,strategy_assessed_outcome,positive,assessed_performance,"p.15, Table 9",with_ai,no
+S101,ai_assessed_outcome,positive,assessed_performance,"p.24, Table 3",unclear,no
+S102,instruction_to_strategy,positive,self_report,"p.12, Tables 4-5",not_applicable,no
+S102,instruction_to_strategy,positive,observed_behaviour,"p.16, Table 8",unclear,no
+S102,strategy_assessed_outcome,positive,assessed_performance,"p.17, Table 9",unclear,no
+S102,strategy_behaviour,positive,observed_behaviour,"p.17, Table 9 note",unclear,no
+S102,ai_assessed_outcome,positive,assessed_performance,"p.16, Table 8",unclear,no
+S102,strategy_use,mixed,participant_account,"p.15, RQ3 themes c-d",not_applicable,not_applicable
+S102,strategy_assessed_outcome,positive,assessed_performance,"p.17, Table 9",unclear,no
+S103,strategy_use,descriptive,self_report,"p.4, Table II",not_applicable,not_applicable
+S103,strategy_use,descriptive,self_report,"p.4, Table III",not_applicable,not_applicable
+S103,perceived_benefit_only,positive,self_report,"p.4, Table IV",not_applicable,not_applicable
+S103,perceived_benefit_only,negative,participant_account,"p.5, Section IV.E",not_applicable,not_applicable
+S104,ai_to_strategy,no_clear_difference,self_report,"p.36, Table 4 (p.25); section 5.1",not_applicable,yes
+S104,ai_to_strategy,positive,self_report,"p.22, Table 4",not_applicable,no
+S104,ai_assessed_outcome,positive,assessed_performance,"p.23, Tables 3-4",without_ai,yes
+S104,strategy_use,descriptive,participant_account,"p.34, Section 4.3.4; Table 6",not_applicable,not_applicable
+S104,perceived_benefit_only,negative,participant_account,"p.33, Section 4.3.2-4.3.3",not_applicable,not_applicable
+S104,ai_to_strategy,positive,self_report,"p.22, Table 5 (p. 27)",not_applicable,yes
+S104,strategy_perceived_benefit,positive,participant_account,"p.35, Section 4.3.4; Table 6",not_applicable,not_applicable
+S108,strategy_use,descriptive,participant_account,"p.10, Sections 4.5.2 and 4.5.4",not_applicable,not_applicable
+S108,strategy_use,mixed,participant_account,"p.10, Sections 4.5.3-4.5.4",not_applicable,not_applicable
+S108,ai_to_strategy,positive,self_report,"p.9, Tables 4-5; section 4.3",not_applicable,not_applicable
+S108,correlate_of_strategy,positive,self_report,"p.8, Table 5",not_applicable,not_applicable
+S108,correlate_of_strategy,positive,self_report,"p.8, Table 5",not_applicable,not_applicable
+S111,strategy_assessed_outcome,positive,assessed_performance,"p.7, Table 2",with_ai,no
+S111,strategy_assessed_outcome,positive,assessed_performance,"p.7, Table 2",with_ai,no
+S111,strategy_assessed_outcome,no_clear_difference,assessed_performance,"p.7, Table 2",with_ai,no
+S111,strategy_assessed_outcome,mixed,assessed_performance,"p.8, Tables 2-3",with_ai,no
+S111,strategy_use,descriptive,self_report,"p.5, Table 1",not_applicable,not_applicable
+S111,ai_assessed_outcome,positive,assessed_performance,"p.7, Table 2",with_ai,no
+S112,ai_to_strategy,positive,observed_behaviour,"p.10, Table 5",with_ai,no
+S112,ai_to_strategy,positive,self_report,"p.10, Table 5",not_applicable,no
+S112,strategy_use,descriptive,participant_account,"p.12, Table 7",not_applicable,not_applicable
+S112,ai_assessed_outcome,positive,assessed_performance,"p.10, Table 5",without_ai,no
+S114,ai_to_strategy,mixed,self_report,"p.5, Section 5.2",not_applicable,yes
+S116,ai_to_strategy,positive,self_report,"p.14, Table 5",not_applicable,no
+S116,ai_to_strategy,positive,self_report,"p.15, Table 5",not_applicable,no
+S116,ai_to_strategy,no_clear_difference,self_report,"p.16, Table 5",not_applicable,no
+S116,ai_to_strategy,positive,self_report,"p.16, Table 6",not_applicable,no
+S116,ai_to_strategy,positive,participant_account,"p.17, Qualitative results",not_applicable,no
+S116,strategy_perceived_benefit,positive,participant_account,"p.17, Qualitative results",not_applicable,not_applicable
+S118,strategy_use,descriptive,participant_account,"p.8, Table 3",not_applicable,not_applicable
+S118,strategy_use,descriptive,participant_account,"p.9, Section on skill or activity; Figure 3",not_applicable,not_applicable
+S118,strategy_perceived_benefit,positive,participant_account,"p.8, Strategies question",not_applicable,not_applicable
+S118,perceived_benefit_only,negative,participant_account,"p.10, Challenges question",not_applicable,not_applicable
+S119,strategy_use,descriptive,participant_account,"p.8, Table 2",not_applicable,not_applicable
+S119,strategy_use,descriptive,participant_account,"p.13, Table 2; Theme 6 summary",not_applicable,not_applicable
+S119,strategy_use,descriptive,participant_account,"p.8, Table 3",not_applicable,not_applicable
+S119,strategy_perceived_benefit,positive,participant_account,"p.11, Theme 2",not_applicable,not_applicable
+S119,strategy_perceived_benefit,mixed,participant_account,"p.11, Theme 3",not_applicable,not_applicable
+S120,correlate_of_strategy,descriptive,observed_behaviour,"p.9, Section 5.1",with_ai,no
+S120,correlate_of_strategy,no_clear_difference,self_report,"p.6, Table 2",not_applicable,not_applicable
+S120,perceived_benefit_only,positive,self_report,"p.6, Table 2",not_applicable,not_applicable
+S120,strategy_perceived_benefit,positive,participant_account,"p.8, Section 4.1.1",not_applicable,not_applicable
+S122,perceived_benefit_only,positive,self_report,"p.7, Table 3",not_applicable,no
+S124,ai_assessed_outcome,positive,assessed_performance,"p.7, Table 3",unclear,no
+S127,strategy_use,descriptive,participant_account,"p.10, Conclusion",not_applicable,not_applicable
+S127,correlate_of_strategy,descriptive,participant_account,"p.6, Data analysis; section 5.2",not_applicable,not_applicable
+S127,strategy_perceived_benefit,positive,participant_account,"p.7, Excerpt 2",not_applicable,not_applicable
+S127,strategy_perceived_benefit,mixed,participant_account,"p.9, Section 5.2",not_applicable,not_applicable
+S127,perceived_benefit_only,negative,self_report,"p.8, Table 5",not_applicable,not_applicable
+S128,strategy_use,descriptive,self_report,"p.7, Figure 7",not_applicable,not_applicable
+S128,strategy_use,descriptive,self_report,"p.8, Figure 9",not_applicable,not_applicable
+S128,strategy_use,descriptive,self_report,"p.6, Figure 4",not_applicable,not_applicable
+S128,perceived_benefit_only,negative,self_report,"p.7, Figure 6",not_applicable,not_applicable
+S128,perceived_benefit_only,mixed,self_report,"p.8, Figure 10",not_applicable,not_applicable
+S129,ai_to_strategy,mixed,self_report,"p.9, Tables 1-3",not_applicable,not_applicable
+S129,ai_to_strategy,mixed,self_report,"p.11, Tables 1, 3, 4",not_applicable,not_applicable
+S129,ai_to_strategy,positive,self_report,"p.11, Table 3 (also Table 1, p9)",not_applicable,not_applicable
+S129,ai_to_strategy,mixed,self_report,"p.11, Table 4",not_applicable,not_applicable
+S129,ai_to_strategy,no_clear_difference,self_report,"p.10, Table 2",not_applicable,not_applicable
+S129,ai_assessed_outcome,positive,assessed_performance,"p.14, Tables 5-6",without_ai,no
+S129,ai_assessed_outcome,mixed,assessed_performance,"p.13, p.13 text, S1 Fig",without_ai,no
+S132,instruction_to_strategy,positive,participant_account,"p.8, Section 4.2.2",not_applicable,not_applicable
+S132,strategy_perceived_benefit,positive,participant_account,"p.6, Section 4.2.1",not_applicable,not_applicable
+S132,strategy_use,mixed,participant_account,"p.9, Section 4.2.3",not_applicable,not_applicable
+S132,perceived_benefit_only,positive,self_report,"p.5, Table 2; Section 4.1",not_applicable,no
+S132,strategy_perceived_benefit,positive,participant_account,"p.8, Section 4.2.2",not_applicable,not_applicable
+S135,ai_assessed_outcome,positive,assessed_performance,"p.4, Tables 3-4",unclear,no
+S137,strategy_use,descriptive,self_report,"p.5, Section 3.1.2",not_applicable,not_applicable
+S138,strategy_use,descriptive,participant_account,"p.10, Discussion",not_applicable,not_applicable
+S138,strategy_perceived_benefit,positive,participant_account,"p.8, 4th student",not_applicable,not_applicable
+S138,perceived_benefit_only,negative,participant_account,"p.9, 2nd student, Anbar",not_applicable,not_applicable
+S138,ai_to_strategy,no_clear_difference,participant_account,"p.11, Conclusion",not_applicable,not_applicable
+S138,strategy_perceived_benefit,positive,participant_account,"p.7, 2nd student, Jadara",not_applicable,not_applicable
+S139,strategy_use,descriptive,self_report,"p.10, Table 1",not_applicable,not_applicable
+S139,correlate_of_strategy,positive,self_report,"p.12, Table 3",not_applicable,not_applicable
+S139,correlate_of_strategy,mixed,self_report,"p.12, Table 3",not_applicable,not_applicable
+S139,ai_to_strategy,negative,participant_account,"p.13, Table 4 / Accuracy theme",not_applicable,not_applicable
+S139,strategy_perceived_benefit,positive,participant_account,"p.14, Personalization theme",not_applicable,not_applicable
+S139,ai_to_strategy,no_clear_difference,participant_account,"p.14, Personalization theme",not_applicable,not_applicable
+S139,correlate_of_strategy,mixed,self_report,"p.12, Table 3 (p11)",not_applicable,not_applicable
+S139,perceived_benefit_only,negative,participant_account,"p.14, Instant feedback theme",not_applicable,not_applicable
+S140,strategy_use,descriptive,participant_account,"p.7, 4.1",not_applicable,not_applicable
+S140,strategy_use,mixed,participant_account,"p.8, 4.2",not_applicable,not_applicable
+S140,ai_to_strategy,negative,participant_account,"p.8, 4.3",not_applicable,not_applicable
+S140,strategy_behaviour,positive,observed_behaviour,"p.7, 4.1, writing artifacts",with_ai,not_applicable
+S140,strategy_behaviour,positive,observed_behaviour,"p.9, 4.3",with_ai,not_applicable
+S140,strategy_perceived_benefit,positive,participant_account,"p.7, Section 4.1",not_applicable,not_applicable
+S140,perceived_benefit_only,negative,participant_account,"p.9, Section 4.3",not_applicable,not_applicable
+S141,strategy_use,descriptive,observed_behaviour,"p.12, Section 5.5",with_ai,not_applicable
+S141,strategy_perceived_benefit,positive,participant_account,"p.11, Section 5.4",not_applicable,not_applicable
+S141,ai_to_strategy,positive,participant_account,"p.11, Section 5.2",not_applicable,no
+S141,strategy_use,descriptive,observed_behaviour,"p.11, Sections 5.2-5.3",with_ai,not_applicable
+S141,perceived_benefit_only,positive,participant_account,"p.12, Section 5.6",not_applicable,not_applicable
+S141,strategy_perceived_benefit,positive,participant_account,"p.17, Appendix B, journal entry",not_applicable,not_applicable
+S141,perceived_benefit_only,negative,participant_account,"p.12, Section 5.7",not_applicable,not_applicable
+S143,strategy_use,descriptive,self_report,"p.14, Table 7",not_applicable,not_applicable
+S144,strategy_use,descriptive,participant_account,"p.13, Emotion Regulation Strategies; Figure 3",not_applicable,not_applicable
+S144,strategy_perceived_benefit,positive,participant_account,"p.13, student 15 quotation",not_applicable,not_applicable
+S144,perceived_benefit_only,mixed,participant_account,"p.12, Table 1",not_applicable,not_applicable
+S144,strategy_use,negative,participant_account,"p.16, Discussion, Emotion Regulation Strategies",not_applicable,not_applicable
+S145,ai_to_strategy,positive,self_report,"p.6, Tables 3 and 5",not_applicable,not_applicable
+S145,ai_to_strategy,mixed,self_report,"p.6, Tables 3-5",not_applicable,not_applicable
+S145,strategy_use,descriptive,observed_behaviour,"p.9, Table 6",with_ai,not_applicable
+S145,strategy_use,descriptive,self_report,"p.6, Table 3",not_applicable,not_applicable
+S145,ai_to_strategy,no_clear_difference,self_report,"p.6, Section 4.1; Table 5",not_applicable,not_applicable
+S146,ai_assessed_outcome,positive,assessed_performance,"p.11, Table 2",with_ai,no
+S146,ai_assessed_outcome,mixed,assessed_performance,"p.10, Table 2",with_ai,no
+S146,ai_assessed_outcome,mixed,assessed_performance,"p.10, Table 1",with_ai,no
+S146,strategy_use,descriptive,self_report,"p.11, Figure 4",not_applicable,not_applicable
+S146,perceived_benefit_only,positive,self_report,"p.12, Tables 3-4",not_applicable,not_applicable
+S146,perceived_benefit_only,negative,participant_account,"p.15, Challenges section, Table 6",not_applicable,not_applicable
+S147,strategy_use,descriptive,observed_behaviour,"p.16, Findings",with_ai,not_applicable
+S147,correlate_of_strategy,positive,observed_behaviour,"p.21, Discussion",with_ai,not_applicable
+S147,correlate_of_strategy,mixed,participant_account,"p.21, Discussion",not_applicable,not_applicable
+S147,strategy_behaviour,mixed,observed_behaviour,"p.11, Findings",with_ai,not_applicable
+S147,ai_assessed_outcome,positive,assessed_performance,"p.15, Findings",with_ai,no
+S147,strategy_use,negative,observed_behaviour,"p.21, Discussion",with_ai,not_applicable
+S147,strategy_behaviour,negative,observed_behaviour,"p.20, Findings, pp.19-20",with_ai,not_applicable
+S148,strategy_use,descriptive,participant_account,"p.9, Section 4.1",not_applicable,not_applicable
+S148,correlate_of_strategy,positive,self_report,"p.11, Section 4.2; Figure 2",not_applicable,not_applicable
+S148,correlate_of_strategy,no_clear_difference,self_report,"p.11, Section 4.2",not_applicable,not_applicable
+S148,correlate_of_strategy,positive,self_report,"p.11, Section 4.2",not_applicable,not_applicable
+S148,ai_to_strategy,positive,participant_account,"p.9, Section 4.1",not_applicable,not_applicable
+S148,ai_to_strategy,negative,participant_account,"p.9, Section 4.1",not_applicable,not_applicable
+S148,ai_to_strategy,negative,participant_account,"p.13, Section 5.2",not_applicable,not_applicable
+S151,ai_to_strategy,positive,self_report,"p.12, Tables 3-4",not_applicable,no
+S151,ai_to_strategy,positive,self_report,"p.12, Table 4",not_applicable,no
+S151,strategy_use,descriptive,participant_account,"p.14, RQ3 themes",not_applicable,not_applicable
+S151,ai_assessed_outcome,positive,assessed_performance,"p.11, Tables 1-2",unclear,no
+S151,ai_assessed_outcome,positive,assessed_performance,"p.11, Tables 1-2",unclear,no
+S151,ai_assessed_outcome,no_clear_difference,assessed_performance,"p.11, Table 2",unclear,no
+S151,strategy_perceived_benefit,positive,participant_account,"p.14, Language development and confidence theme",not_applicable,not_applicable
+S151,perceived_benefit_only,negative,participant_account,"p.14, Critical reflections theme",not_applicable,not_applicable
+S154,strategy_use,descriptive,participant_account,"p.9, Section 4.3",not_applicable,not_applicable
+S154,correlate_of_strategy,mixed,participant_account,"p.9, Section 4.3",not_applicable,not_applicable
+S154,ai_to_strategy,positive,participant_account,"p.9, Section 4.3",not_applicable,not_applicable
+S154,strategy_use,descriptive,participant_account,"p.10, Section 5.1",not_applicable,not_applicable
+S154,strategy_perceived_benefit,negative,participant_account,"p.7, Table 2; Section 5.2 p. 11",not_applicable,not_applicable
+S155,instruction_to_strategy,descriptive,observed_behaviour,"p.12, Table 4",with_ai,no
+S158,correlate_of_strategy,mixed,observed_behaviour,"p.9, Table 2; section 4.1.1.3",with_ai,no
+S158,correlate_of_strategy,descriptive,observed_behaviour,"p.8, Table 2",with_ai,no
+S158,correlate_of_strategy,no_clear_difference,observed_behaviour,"p.9, Section 4.1.1.3",with_ai,no
+S158,correlate_of_strategy,descriptive,participant_account,"p.11, Section 4.2.3",not_applicable,not_applicable
+S158,correlate_of_strategy,no_clear_difference,observed_behaviour,"p.8, Table 2; section 4.1.1.1",with_ai,no
+S161,ai_to_strategy,positive,self_report,"p.13, Fig. 2 note; table p.15",not_applicable,no
+S161,ai_to_strategy,no_clear_difference,self_report,"p.16, Section 5.2.2",not_applicable,no
+S161,correlate_of_strategy,negative,self_report,"p.16, Table 5",not_applicable,not_applicable
+S161,ai_assessed_outcome,positive,assessed_performance,"p.1, Abstract; section 7.1",unclear,no
+S161,strategy_behaviour,mixed,observed_behaviour,"p.24, Section 6.5.3",with_ai,no
+S161,ai_assessed_outcome,mixed,observed_behaviour,"p.21, Section 6.3.1",with_ai,no
+S163,instruction_to_strategy,positive,self_report,"p.12, Table 1",not_applicable,no
+S163,ai_to_strategy,negative,self_report,"p.13, Tables 2-3",not_applicable,no
+S163,instruction_to_strategy,positive,self_report,"p.13, Tables 2-3",not_applicable,no
+S163,instruction_to_strategy,no_clear_difference,self_report,"p.13, Table 2",not_applicable,no
+S163,ai_to_strategy,mixed,participant_account,"p.16, Themes 1-2",not_applicable,no
+S163,ai_to_strategy,mixed,self_report,"p.13, Tables 2-3 (pp14-15)",not_applicable,no
+S163,strategy_perceived_benefit,mixed,participant_account,"p.15, Theme 1 (pp15-16)",not_applicable,no
+S164,strategy_use,descriptive,observed_behaviour,"p.9, Style A",without_ai,not_applicable
+S165,ai_assessed_outcome,mixed,assessed_performance,"p.2, Results RQ2; Table II",unclear,no
+S166,perceived_benefit_only,positive,self_report,"p.10, 4.2.1.3, Table 5",not_applicable,not_applicable
+S166,perceived_benefit_only,no_clear_difference,self_report,"p.12, 5 Discussion",not_applicable,not_applicable
+S167,ai_to_strategy,positive,self_report,"p.18, Metacognitive resilience; Table 6",not_applicable,no
+S167,ai_to_strategy,positive,self_report,"p.18, Social resilience; Table 6",not_applicable,no
+S167,ai_assessed_outcome,positive,assessed_performance,"p.16, Overall speaking performance; Table 3",unclear,no
+S167,ai_assessed_outcome,no_clear_difference,assessed_performance,"p.17, Table 4",unclear,no
+S171,correlate_of_strategy,positive,self_report,"p.6, RQ1 text and Table 1 (p.7)",not_applicable,not_applicable
+S171,correlate_of_strategy,positive,self_report,"p.7, Table 1, item 3; text p7",not_applicable,not_applicable
+S171,correlate_of_strategy,mixed,self_report,"p.8, Table 2, items 13 and 16",not_applicable,not_applicable
+S171,correlate_of_strategy,no_clear_difference,self_report,"p.8, Table 3 (p9); text p8",not_applicable,not_applicable
+S171,correlate_of_strategy,no_clear_difference,self_report,"p.6, RQ1 text; Table 1 (p7)",not_applicable,not_applicable
+S171,correlate_of_strategy,positive,self_report,"p.7, RQ2 text; Table 2 (p8)",not_applicable,not_applicable
+S174,strategy_use,descriptive,observed_behaviour,"p.13, Table 3",with_ai,no
+S174,correlate_of_strategy,descriptive,observed_behaviour,"p.13, Cognitive engagement",with_ai,no
+S174,ai_assessed_outcome,positive,assessed_performance,"p.11, Table 2",with_ai,no
+S174,strategy_assessed_outcome,negative,assessed_performance,"p.16, End of cognitive engagement section",with_ai,no
+S174,strategy_use,descriptive,observed_behaviour,"p.13, Cognitive engagement",with_ai,no
+S174,correlate_of_strategy,descriptive,participant_account,"p.17, RQ3",not_applicable,not_applicable
+S176,strategy_use,descriptive,observed_behaviour,"p.7, Table 2",with_ai,not_applicable
+S176,strategy_assessed_outcome,no_clear_difference,assessed_performance,"p.8, Section 4.2.1",with_ai,no
+S176,strategy_assessed_outcome,positive,assessed_performance,"p.8, Figure 5",with_ai,no
+S176,strategy_assessed_outcome,descriptive,assessed_performance,"p.8, Section 4.2.1",with_ai,no
+S176,perceived_benefit_only,mixed,self_report,"p.10, Sections 4.3.1-4.3.2, pp.9-10",not_applicable,not_applicable
+S178,ai_assessed_outcome,positive,assessed_performance,"p.9, Table 5",unclear,no
+S178,strategy_use,descriptive,participant_account,"p.16, Section 5.4.1",not_applicable,not_applicable
+S180,strategy_use,descriptive,observed_behaviour,"p.11, Tables 3, 6, 7",with_ai,not_applicable
+S180,instruction_to_strategy,positive,observed_behaviour,"p.15, Tables 6-7",with_ai,no
+S180,instruction_to_strategy,mixed,observed_behaviour,"p.15, Table 7",with_ai,yes
+S180,strategy_use,descriptive,observed_behaviour,"p.17, Sustained effects",with_ai,yes
+S180,strategy_behaviour,negative,observed_behaviour,"p.14, Excerpts 3-4",with_ai,no
+S180,strategy_perceived_benefit,positive,participant_account,"p.17, Excerpts 7-9",not_applicable,no
+S180,strategy_behaviour,mixed,observed_behaviour,"p.18, Discussion",with_ai,yes
+S181,ai_to_strategy,positive,observed_behaviour,"p.17, Table 4",unclear,no
+S181,ai_to_strategy,positive,observed_behaviour,"p.19, Table 5",unclear,yes
+S181,ai_assessed_outcome,positive,assessed_performance,"p.14, Tables 1, 4",unclear,no
+S181,ai_to_strategy,mixed,participant_account,"p.20, Qualitative findings",not_applicable,not_applicable
+S181,ai_to_strategy,positive,participant_account,"p.21, Affective framing",unclear,not_applicable
+S181,ai_to_strategy,positive,participant_account,"p.21, Strategic revision behavior",not_applicable,not_applicable
+S181,perceived_benefit_only,mixed,participant_account,"p.21, Qualitative findings (pp20-21)",not_applicable,not_applicable
+S181,ai_assessed_outcome,positive,assessed_performance,"p.14, Tables 1 and 5",unclear,yes
+S182,strategy_use,descriptive,participant_account,"p.6, Figure 4",not_applicable,not_applicable
+S182,perceived_benefit_only,mixed,participant_account,"p.6, Figures 2-3, pp.5-6",not_applicable,not_applicable
+S184,correlate_of_strategy,positive,self_report,"p.7, Table 6; Section 4.3",not_applicable,not_applicable
+S184,correlate_of_strategy,positive,self_report,"p.5, Table 2",not_applicable,not_applicable
+S184,strategy_use,mixed,participant_account,"p.9, Section 4.4.1",not_applicable,not_applicable
+S184,strategy_use,negative,participant_account,"p.9, Section 4.4.2",not_applicable,not_applicable
+S184,strategy_use,descriptive,participant_account,"p.10, Section 4.4.4",not_applicable,not_applicable
+S184,perceived_benefit_only,positive,participant_account,"p.9, Section 4.4.2",not_applicable,not_applicable
+S185,perceived_benefit_only,descriptive,self_report,"p.9, 3.1.3",not_applicable,not_applicable
+S186,strategy_use,descriptive,participant_account,"p.11, Figure 4",not_applicable,not_applicable
+S186,strategy_perceived_benefit,positive,participant_account,"p.12, Cognitive change",not_applicable,not_applicable
+S186,strategy_perceived_benefit,negative,participant_account,"p.12, Attention deployment",not_applicable,not_applicable
+S186,strategy_perceived_benefit,positive,participant_account,"p.13, Response modulation, PF1",not_applicable,not_applicable
+S187,strategy_use,descriptive,participant_account,"p.9, Results, extrovert section",not_applicable,not_applicable
+S187,strategy_use,descriptive,participant_account,"p.10, Results, introvert section",not_applicable,not_applicable
+S187,correlate_of_strategy,mixed,participant_account,"p.12, Cross-Group Comparison; Table 2",not_applicable,not_applicable
+S187,strategy_perceived_benefit,positive,participant_account,"p.11, Introvert section",not_applicable,not_applicable
+S187,strategy_perceived_benefit,positive,participant_account,"p.10, Results, extrovert section",not_applicable,not_applicable
+S190,ai_to_strategy,positive,observed_behaviour,"p.10, Tables 1-3",unclear,no
+S190,ai_to_strategy,negative,observed_behaviour,"p.10, Table 2; explanation in Discussion p.14",unclear,no
+S190,ai_assessed_outcome,mixed,assessed_performance,"p.13, Tables 4-6",unclear,no
+S190,strategy_use,descriptive,observed_behaviour,"p.9, Tables 1-2",unclear,no
+S191,ai_assessed_outcome,positive,assessed_performance,"p.18, Table 5 and text",with_ai,no
+S191,perceived_benefit_only,positive,self_report,"p.23, Table 7",not_applicable,not_applicable
+S192,correlate_of_strategy,descriptive,self_report,"p.5, Section 4.2",not_applicable,not_applicable
+S192,correlate_of_strategy,positive,self_report,"p.3, Section 3.4; Table 3",not_applicable,not_applicable
+S192,correlate_of_strategy,mixed,self_report,"p.5, Table 4",not_applicable,not_applicable
+S192,strategy_use,descriptive,self_report,"p.1, Introduction",not_applicable,not_applicable
+S192,perceived_benefit_only,negative,self_report,"p.1, Introduction",not_applicable,not_applicable
+S194,strategy_use,descriptive,participant_account,"p.9, Findings",not_applicable,not_applicable
+S194,strategy_use,descriptive,participant_account,"p.10, Findings",not_applicable,not_applicable
+S194,strategy_perceived_benefit,positive,participant_account,"p.9, P1 interview",not_applicable,not_applicable
+S194,perceived_benefit_only,negative,participant_account,"p.7, Findings",not_applicable,not_applicable
+S194,strategy_perceived_benefit,positive,participant_account,"p.10, Resource-combination strategies",not_applicable,not_applicable
+S194,strategy_perceived_benefit,negative,participant_account,"p.7, P3 reflection",not_applicable,not_applicable
+S194,perceived_benefit_only,positive,participant_account,"p.7, Perceptions of AI feedback",not_applicable,not_applicable
+S196,strategy_use,descriptive,participant_account,"p.9, Table 5",not_applicable,not_applicable
+S196,strategy_use,descriptive,self_report,"p.8, Table 4",not_applicable,not_applicable
+S196,ai_assessed_outcome,positive,assessed_performance,"p.6, Tables 1-2",unclear,no
+S196,perceived_benefit_only,positive,self_report,"p.8, Table 4",not_applicable,not_applicable
+S198,strategy_use,descriptive,self_report,"p.1, Results; Table 1",not_applicable,not_applicable
+S198,strategy_perceived_benefit,positive,participant_account,"p.2, Results, interview themes",not_applicable,not_applicable
+S199,ai_to_strategy,positive,participant_account,"p.7, Themes 1-2",not_applicable,not_applicable
+S199,strategy_perceived_benefit,positive,participant_account,"p.7, Theme 1",not_applicable,not_applicable
+S199,perceived_benefit_only,negative,participant_account,"p.8, Theme 4",not_applicable,not_applicable
+S199,ai_assessed_outcome,positive,assessed_performance,"p.6, Table 3",unclear,no
+S200,ai_to_strategy,positive,self_report,"p.12, Table 2",not_applicable,no
+S200,ai_assessed_outcome,positive,assessed_performance,"p.12, Table 3",unclear,no
+S202,strategy_use,negative,observed_behaviour,"p.14, Table 6",with_ai,no
+S202,ai_assessed_outcome,mixed,assessed_performance,"p.12, Table 2; Section 4.2",with_ai,no
+S202,ai_assessed_outcome,positive,assessed_performance,"p.13, Table 3",with_ai,no
+S202,ai_to_strategy,mixed,observed_behaviour,"p.14, Table 5",with_ai,no
+S202,ai_to_strategy,positive,observed_behaviour,"p.13, Table 4",with_ai,no
+S204,strategy_use,descriptive,self_report,"p.6, Tables 4 and 6",not_applicable,not_applicable
+S204,correlate_of_strategy,no_clear_difference,self_report,"p.7, Table 4 text",not_applicable,not_applicable
+S204,correlate_of_strategy,no_clear_difference,self_report,"p.11, Table 6",not_applicable,not_applicable
+S204,correlate_of_strategy,mixed,self_report,"p.9, Table 5",not_applicable,not_applicable
+S206,strategy_use,descriptive,self_report,"p.12, Section 4.1, pp.11-12; Table 3",not_applicable,not_applicable
+S206,correlate_of_strategy,positive,self_report,"p.14, Table 6",not_applicable,not_applicable
+S206,correlate_of_strategy,mixed,self_report,"p.14, Table 6",not_applicable,not_applicable
+S208,perceived_benefit_only,positive,self_report,"p.9, Results, H1; Table 1",not_applicable,not_applicable
+S209,strategy_use,descriptive,participant_account,"p.10, Results, Theme 2",not_applicable,not_applicable
+S209,strategy_use,descriptive,participant_account,"p.10, Results, Theme 2",not_applicable,not_applicable
+S209,correlate_of_strategy,positive,participant_account,"p.10, Results, Theme 2",not_applicable,not_applicable
+S209,strategy_perceived_benefit,positive,participant_account,"p.10, Results, Theme 2",not_applicable,not_applicable
+S210,strategy_use,descriptive,participant_account,"p.12, Section 5",not_applicable,not_applicable
+S210,perceived_benefit_only,positive,participant_account,"p.8, Section 4.1.1",not_applicable,not_applicable
+S210,perceived_benefit_only,positive,participant_account,"p.8, Section 4.1.2",not_applicable,not_applicable
+S210,strategy_use,descriptive,participant_account,"p.11, Section 5, R2-R13",not_applicable,not_applicable
+S210,strategy_use,descriptive,participant_account,"p.10, Section 5, R4, R5, R10; p.12 R15, R16",not_applicable,not_applicable
+S213,ai_assessed_outcome,positive,assessed_performance,"p.10, Table 2",with_ai,no
+S213,ai_assessed_outcome,no_clear_difference,assessed_performance,"p.12, Table 6",with_ai,no
+S216,strategy_use,descriptive,participant_account,"p.8, Results",not_applicable,not_applicable
+S216,ai_to_strategy,positive,participant_account,"p.7, Impact on Paraphrasing",not_applicable,not_applicable
+S216,perceived_benefit_only,negative,participant_account,"p.7, Role in Improving Writing Skills",not_applicable,not_applicable
+S216,perceived_benefit_only,mixed,participant_account,"p.7, Effect on Writing Confidence",not_applicable,not_applicable
+S217,instruction_to_strategy,descriptive,participant_account,"p.11, Theme 1",not_applicable,not_applicable
+S217,ai_assessed_outcome,no_clear_difference,assessed_performance,"p.10, Table 6",unclear,no
+S217,ai_assessed_outcome,positive,assessed_performance,"p.10, Table 5",unclear,no
+S217,strategy_perceived_benefit,positive,participant_account,"p.11, Theme 3",not_applicable,not_applicable
+S217,strategy_use,descriptive,participant_account,"p.11, Themes 2-3",not_applicable,not_applicable
+S217,perceived_benefit_only,mixed,participant_account,"p.11, Themes 1-3",not_applicable,not_applicable
+S221,strategy_use,descriptive,self_report,"p.8, Table 4 (p. 7) and text p. 8",not_applicable,not_applicable
+S221,strategy_use,descriptive,self_report,"p.7, Idea Planning items",not_applicable,not_applicable
+S221,strategy_use,descriptive,self_report,"p.8, Feedback Handling",not_applicable,not_applicable
+S221,strategy_use,descriptive,participant_account,"p.9, Qualitative results",not_applicable,not_applicable
+S221,strategy_use,descriptive,participant_account,"p.13, Challenges and solutions",not_applicable,not_applicable
+S221,strategy_perceived_benefit,positive,participant_account,"p.9, Planning stage",not_applicable,not_applicable
+S221,perceived_benefit_only,negative,participant_account,"p.13, Challenges",not_applicable,not_applicable
+S222,ai_to_strategy,positive,self_report,"p.4, Table 1",not_applicable,not_applicable
+S222,ai_to_strategy,positive,self_report,"p.5, Table 2",not_applicable,not_applicable
+S222,strategy_use,descriptive,participant_account,"p.6, Qualitative findings",not_applicable,not_applicable
+S222,strategy_use,negative,participant_account,"p.6, Surface-level use",not_applicable,not_applicable
+S222,strategy_use,descriptive,participant_account,"p.6, Strategic use for writing and revision",not_applicable,not_applicable
+S222,strategy_perceived_benefit,positive,participant_account,"p.6, Confidence and reduced language anxiety",not_applicable,not_applicable
+S224,strategy_use,descriptive,observed_behaviour,"p.5, Section 5.3",with_ai,no
+S224,strategy_assessed_outcome,positive,assessed_performance,"p.5, Section 5.3",unclear,no
+S224,ai_assessed_outcome,positive,assessed_performance,"p.4, Table 1; Section 5.1",unclear,no
+S224,perceived_benefit_only,mixed,self_report,"p.5, Sections 5.2 and 5.4; Table 2",not_applicable,no
+S226,ai_to_strategy,descriptive,self_report,"p.11, Table 8",not_applicable,not_applicable
+S226,ai_to_strategy,descriptive,self_report,"p.11, Table 8",not_applicable,not_applicable
+S226,ai_to_strategy,positive,participant_account,"p.12, Qualitative data",not_applicable,not_applicable
+S226,perceived_benefit_only,positive,self_report,"p.12, Table 9",not_applicable,not_applicable
+S230,ai_to_strategy,positive,self_report,"p.14, Table 4",not_applicable,no
+S230,ai_to_strategy,no_clear_difference,self_report,"p.14, Table 4",not_applicable,no
+S230,ai_assessed_outcome,positive,assessed_performance,"p.12, Table 2",unclear,no
+S230,strategy_perceived_benefit,positive,participant_account,"p.14, Interview results",not_applicable,not_applicable
+S230,ai_to_strategy,positive,self_report,"p.12, Table 3",not_applicable,no
+S230,perceived_benefit_only,no_clear_difference,self_report,"p.14, Table 5",not_applicable,no
+S233,strategy_use,descriptive,participant_account,"p.4, Section 4.1",not_applicable,not_applicable
+S233,strategy_assessed_outcome,descriptive,assessed_performance,"p.4, Section 4.2",with_ai,no
+S233,strategy_assessed_outcome,negative,assessed_performance,"p.4, Section 4.2",with_ai,no
+S234,ai_assessed_outcome,positive,assessed_performance,"p.8, Table 5",unclear,no
+S234,ai_assessed_outcome,no_clear_difference,assessed_performance,"p.9, Tables 8-9",unclear,no
+S235,strategy_use,descriptive,participant_account,"p.9, Section 4.1",not_applicable,not_applicable
+S235,strategy_use,descriptive,observed_behaviour,"p.10, Section 4.1.2",with_ai,no
+S235,strategy_use,descriptive,participant_account,"p.10, Section 4.1.2",not_applicable,not_applicable
+S238,strategy_use,descriptive,observed_behaviour,"p.12, Section 4.1, Figure 1",with_ai,no
+S238,strategy_use,mixed,participant_account,"p.21, Section 4.2.2",not_applicable,not_applicable
+S238,strategy_perceived_benefit,positive,participant_account,"p.20, Section 4.2.2, S3 excerpt",not_applicable,not_applicable
+S238,strategy_use,descriptive,participant_account,"p.16, Sections 4.2.1-4.2.3 (pp16-25); Table 3",not_applicable,not_applicable
+S238,strategy_use,descriptive,observed_behaviour,"p.14, Section 4.1 (pp13-14), Figure 2",with_ai,no
+S238,strategy_perceived_benefit,positive,participant_account,"p.25, Section 4.2.3",not_applicable,not_applicable
+S239,strategy_use,descriptive,participant_account,"p.12, Section 5.7.3, Table 9",not_applicable,not_applicable
+S239,perceived_benefit_only,positive,participant_account,"p.12, Section 5.7.1",not_applicable,not_applicable
+S239,perceived_benefit_only,negative,participant_account,"p.12, Section 5.7.2",not_applicable,not_applicable
+S239,perceived_benefit_only,mixed,self_report,"p.10, Section 5.4, Table 6",not_applicable,not_applicable
+S239,strategy_perceived_benefit,negative,participant_account,"p.12, Section 5.7.3",not_applicable,not_applicable
+S239,strategy_perceived_benefit,positive,participant_account,"p.12, Section 5.7.1",not_applicable,not_applicable
+S240,strategy_use,descriptive,participant_account,"p.10, Section 4.2.1; also 4.1",not_applicable,not_applicable
+S240,strategy_perceived_benefit,positive,participant_account,"p.12, Section 4.2.1, Participant 19",not_applicable,not_applicable
+S240,perceived_benefit_only,negative,participant_account,"p.10, Section 4.2.1, Participant 18",not_applicable,not_applicable
+S240,perceived_benefit_only,negative,participant_account,"p.12, Section 4.2.1",not_applicable,not_applicable
+S240,strategy_perceived_benefit,positive,participant_account,"p.11, Section 4.2.1, Participant 5",not_applicable,not_applicable
+S240,strategy_perceived_benefit,mixed,participant_account,"p.12, Section 4.2.1, Participant 9",not_applicable,not_applicable
+S240,strategy_perceived_benefit,negative,participant_account,"p.13, Section 4.2.2, Participant 5",not_applicable,not_applicable
+S242,strategy_use,descriptive,participant_account,"p.7, Findings",not_applicable,not_applicable
+S242,strategy_use,descriptive,participant_account,"p.11, Critical awareness and limitations",not_applicable,not_applicable
+S242,strategy_use,descriptive,participant_account,"p.7, Findings",not_applicable,not_applicable
+S242,perceived_benefit_only,positive,participant_account,"p.13, Discussion, Fig. 2",not_applicable,not_applicable
+S242,perceived_benefit_only,mixed,participant_account,"p.11, Critical awareness and limitations; Figure 4",not_applicable,not_applicable
+S243,strategy_use,descriptive,observed_behaviour,"p.17, Table 5",unclear,no
+S243,perceived_benefit_only,positive,self_report,"p.18, Table 7 and text",not_applicable,no
+S243,perceived_benefit_only,no_clear_difference,self_report,"p.18, Table 7 and text",not_applicable,no
+S243,ai_assessed_outcome,positive,assessed_performance,"p.15, Table 2",unclear,no
+S243,ai_assessed_outcome,no_clear_difference,assessed_performance,"p.16, Table 3",unclear,no
+S243,ai_assessed_outcome,mixed,assessed_performance,"p.16, Table 4 (p.17) and text",unclear,no
+S243,perceived_benefit_only,mixed,participant_account,"p.19, Interview section",not_applicable,not_applicable
