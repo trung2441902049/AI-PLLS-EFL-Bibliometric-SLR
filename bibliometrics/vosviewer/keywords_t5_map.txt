@@ -1,0 +1,27 @@
+id	label	weight<Links>	weight<Total link strength>	weight<Occurrences>	score<Avg. pub. year>
+1	academic writing	10	11	7	2025.7143
+2	ai in education	5	6	6	2025.5000
+3	ai-assisted writing	4	4	5	2025.8000
+4	argumentative writing	8	10	5	2025.8000
+5	artificial intelligence	18	54	53	2025.1509
+6	automated writing evaluation	10	11	9	2024.5556
+7	chatbots	6	8	5	2025.0000
+8	chatgpt	12	27	24	2025.3333
+9	efl	12	30	23	2025.1739
+10	efl learners	10	16	13	2025.3846
+11	efl students	3	7	5	2024.8000
+12	efl writing	11	24	19	2025.3158
+13	emotion regulation strategies	5	7	5	2025.2000
+14	generative ai	18	44	37	2025.7838
+15	higher education	5	10	9	2024.5556
+16	l2 writing	13	15	8	2025.8750
+17	large language models	8	9	6	2026.0000
+18	learner autonomy	8	13	8	2025.6250
+19	metacognition	6	9	5	2025.8000
+20	metacognitive strategies	8	14	10	2025.5000
+21	motivation	5	6	6	2025.5000
+22	self-regulated learning	19	38	25	2025.4800
+23	self-regulated learning strategies	7	8	6	2026.0000
+24	speaking skills	3	4	6	2023.0000
+25	writing performance	8	8	5	2025.6000
+26	writing strategies	6	9	5	2025.2000
