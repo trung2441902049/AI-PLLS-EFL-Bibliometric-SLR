@@ -1,0 +1,4 @@
+step,excluded,note
+first round,128,"one reviewer, 241 records"
+after recheck and reconciliation,60,86 of 96 exclusions for insufficient strategy data were reconsidered
+after AI-assisted questions,80,21 exclusions restored and one record referred

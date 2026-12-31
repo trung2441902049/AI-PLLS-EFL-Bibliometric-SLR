@@ -1,0 +1,5 @@
+comparison,sample,first_reviewer_decisions_used,both_refer,first_refers_second_excludes,first_excludes_second_refers,both_exclude,reported_kappa
+A,1,initial decisions,21,2,14,13,.38
+B1,2,initial decisions,16,1,4,4,.49
+B2,2,after recheck under clarified rules,20,3,0,2,.52
+B3,2,after AI-assisted questions (three decisions changed),19,1,1,4,.75
