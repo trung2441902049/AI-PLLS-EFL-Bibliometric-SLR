@@ -1,0 +1,10 @@
+scenario,study_units,metacognitive,percent,strategy_related_to_assessed_outcome,percent_assessed
+core,88,76,86.4,11,12.5
+core and both readers,94,82,87.2,13,13.8
+core and either reader,100,87,87.0,13,13.0
+core and all 18,106,92,86.8,14,13.2
+pair counted twice,89,77,86.5,11,12.4
+pair omitted,87,75,86.2,11,12.6
+without mixed exposure and enrolment examples,86,74,86.0,9,10.5
+without machine translation,76,67,88.2,11,14.5
+core and late reports,97,84,86.6,12,12.4

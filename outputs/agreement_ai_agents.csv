@@ -1,0 +1,13 @@
+measure,count
+reports assessed by both agents,147
+"same decision, all reports",131
+reports in the random sample,30
+"same decision, random sample",28
+"same decision and code, random sample",27
+"entries checked, random sample",246
+entries correct,225
+entries with a minor error,14
+entries with a major error,7
+other errors in study details or eligibility,7
+entries added by the checker,9
+proposals changed after the check,9

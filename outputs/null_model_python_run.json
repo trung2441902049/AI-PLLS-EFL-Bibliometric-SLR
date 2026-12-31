@@ -1,0 +1,18 @@
+{
+ "incidence": 1168,
+ "links": 114,
+ "links_weight_ge2": 42,
+ "networks": 5000,
+ "nodes": 26,
+ "null_links_95": [
+  101.0,
+  127.0
+ ],
+ "null_links_mean": 113.3282,
+ "numpy": "2.5.3",
+ "python": "3.13.18",
+ "records": 223,
+ "seconds": 16,
+ "share_swaps_accepted": 0.9390628737225484,
+ "terms": 703
+}

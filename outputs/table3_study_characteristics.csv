@@ -1,0 +1,63 @@
+characteristic,value,studies
+Design,qualitative,24
+Design,comparison of conditions,23
+Design,descriptive mixed methods,18
+Design,cross-sectional survey,16
+Design,other,7
+Comparison of conditions,not randomised,12
+Comparison of conditions,individuals randomised,6
+Comparison of conditions,classes randomised,5
+Level of study,undergraduate,58
+Level of study,mixed_HE,9
+Level of study,HE_unspecified,8
+Level of study,postgraduate,8
+Level of study,preparatory,4
+Level of study,vocational,1
+Language focus (may overlap),writing,64
+Language focus (may overlap),vocabulary,23
+Language focus (may overlap),general_English,20
+Language focus (may overlap),grammar,16
+Language focus (may overlap),speaking,15
+Language focus (may overlap),reading,10
+Language focus (may overlap),translation,7
+Language focus (may overlap),listening,4
+Language focus (may overlap),pronunciation,3
+AI tool as coded (may overlap),genai_chat,62
+AI tool as coded (may overlap),awe,18
+AI tool as coded (may overlap),machine_translation,12
+AI tool as coded (may overlap),unspecified,10
+AI tool as coded (may overlap),other,9
+AI tool as coded (may overlap),speech_tool,8
+AI tool as coded (may overlap),chatbot_other,5
+AI tool as coded (may overlap),custom_genai_system,5
+AI tool as coded (may overlap),adaptive_app,4
+AI tool as coded (may overlap),tutoring_system,2
+Country (may overlap),China,36
+Country (may overlap),Saudi Arabia,9
+Country (may overlap),South Korea,6
+Country (may overlap),Indonesia,5
+Country (may overlap),Vietnam,4
+Country (may overlap),Jordan,3
+Country (may overlap),Iraq,2
+Country (may overlap),Japan,2
+Country (may overlap),Oman,2
+Country (may overlap),Taiwan,2
+Country (may overlap),Thailand,2
+Country (may overlap),Türkiye,2
+Country (may overlap),Algeria,1
+Country (may overlap),Australia,1
+Country (may overlap),Bangladesh,1
+Country (may overlap),Croatia,1
+Country (may overlap),Czech Republic,1
+Country (may overlap),Ethiopia,1
+Country (may overlap),Hong Kong,1
+Country (may overlap),Hungary,1
+Country (may overlap),Malaysia,1
+Country (may overlap),Nepal,1
+Country (may overlap),Northern Cyprus,1
+Country (may overlap),Pakistan,1
+Country (may overlap),United Kingdom,1
+Country (may overlap),"unresolved (S89 and S222, counted once)",1
+Delayed or AI-free measure,delayed measure,4
+Delayed or AI-free measure,writing test without AI,5
+Delayed or AI-free measure,either,7

@@ -1,0 +1,53 @@
+metric,term,records,observed,null_mean,null_2.5,null_97.5,z,p_two_sided_unadjusted,n_networks
+degree,academic writing,7,10,6.8716,3.0,11.0,1.6389,0.17556,5000
+degree,ai in education,6,5,6.1592,3.0,10.0,-0.6325,0.73825,5000
+degree,ai-assisted writing,5,4,5.3346,2.0,9.0,-0.7506,0.66027,5000
+degree,argumentative writing,5,8,5.3362,2.0,9.0,1.492,0.22236,5000
+degree,artificial intelligence,53,18,20.8586,17.0,24.0,-1.6461,0.17876,5000
+degree,automated writing evaluation,9,10,8.1756,4.0,12.0,0.9092,0.4975,5000
+degree,chatbots,5,6,5.318,2.0,9.0,0.3814,0.88062,5000
+degree,chatgpt,24,12,14.6732,10.0,19.0,-1.1997,0.33913,5000
+degree,efl,23,12,14.2592,10.0,19.0,-1.0278,0.43431,5000
+degree,efl learners,13,10,10.4004,6.0,15.0,-0.1874,1,5000
+degree,efl students,5,3,5.3188,2.0,9.0,-1.2876,0.29914,5000
+degree,efl writing,19,11,12.93,9.0,17.0,-0.8663,0.5247,5000
+degree,emotion regulation strategies,5,5,5.3656,2.0,9.0,-0.2043,1,5000
+degree,generative ai,37,18,17.9856,14.0,22.0,0.007,1,5000
+degree,higher education,9,5,8.208,4.0,12.0,-1.6073,0.16117,5000
+degree,l2 writing,8,13,7.5822,4.0,12.0,2.6992,0.0176,5000
+degree,large language models,6,8,6.1366,3.0,10.0,0.9988,0.45071,5000
+degree,learner autonomy,8,8,7.5838,4.0,12.0,0.2069,1,5000
+degree,metacognition,5,6,5.3406,2.0,9.0,0.3596,0.89542,5000
+degree,metacognitive strategies,10,8,8.7548,5.0,13.0,-0.3651,0.90182,5000
+degree,motivation,6,5,6.1438,3.0,10.0,-0.6065,0.76345,5000
+degree,self-regulated learning,25,19,14.9494,11.0,19.0,1.8639,0.10598,5000
+degree,self-regulated learning strategies,6,7,6.1568,3.0,10.0,0.4525,0.83063,5000
+degree,speaking skills,6,3,6.158,3.0,10.0,-1.7027,0.13997,5000
+degree,writing performance,5,8,5.3038,2.0,9.0,1.4938,0.22835,5000
+degree,writing strategies,5,6,5.352,2.0,9.0,0.3606,0.89342,5000
+strength,academic writing,7,11,8.8954,4.0,14.0,0.7928,0.53229,5000
+strength,ai in education,6,6,7.6312,3.0,13.0,-0.678,0.65067,5000
+strength,ai-assisted writing,5,4,6.3548,2.0,11.0,-1.0727,0.39472,5000
+strength,argumentative writing,5,10,6.3606,2.0,11.0,1.6287,0.16517,5000
+strength,artificial intelligence,53,54,57.9464,46.0,70.0,-0.6471,0.57948,5000
+strength,automated writing evaluation,9,11,11.275,6.0,17.0,-0.0931,1,5000
+strength,chatbots,5,8,6.3558,2.0,11.0,0.73,0.58588,5000
+strength,chatgpt,24,27,28.926,20.0,38.0,-0.4199,0.78624,5000
+strength,efl,23,30,27.737,19.0,37.0,0.5069,0.67107,5000
+strength,efl learners,13,16,16.139,10.0,23.0,-0.04,1,5000
+strength,efl students,5,7,6.3338,2.0,11.0,0.2978,0.89182,5000
+strength,efl writing,19,24,23.2254,15.975000000000009,31.0,0.1877,0.92981,5000
+strength,emotion regulation strategies,5,7,6.3984,2.0,11.0,0.2661,0.92022,5000
+strength,generative ai,37,44,42.5744,32.0,53.0,0.2612,0.87063,5000
+strength,higher education,9,10,11.3554,6.0,17.0,-0.4667,0.79624,5000
+strength,l2 writing,8,15,10.124,5.0,16.0,1.7114,0.14037,5000
+strength,large language models,6,9,7.5874,3.0,13.0,0.5788,0.67467,5000
+strength,learner autonomy,8,13,10.0924,5.0,16.0,1.027,0.38632,5000
+strength,metacognition,5,9,6.374,2.0,11.0,1.1398,0.34953,5000
+strength,metacognitive strategies,10,14,12.4964,7.0,19.0,0.4767,0.72505,5000
+strength,motivation,6,6,7.6128,3.0,13.0,-0.6546,0.68746,5000
+strength,self-regulated learning,25,38,29.9974,21.0,39.0,1.7558,0.10438,5000
+strength,self-regulated learning strategies,6,8,7.655,3.0,13.0,0.1411,1,5000
+strength,speaking skills,6,4,7.6426,3.0,13.0,-1.4983,0.17836,5000
+strength,writing performance,5,8,6.325,2.0,11.0,0.7459,0.57588,5000
+strength,writing strategies,5,9,6.3792,2.0,11.0,1.1629,0.34553,5000

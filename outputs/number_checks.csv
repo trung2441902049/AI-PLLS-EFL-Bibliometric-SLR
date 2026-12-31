@@ -1,0 +1,87 @@
+article_section,item,reported,recomputed,result
+4.1,records screened,241,241,match
+4.1,advanced or unclear and sent to full text,161,161,match
+4.1,excluded at title and abstract,80,80,match
+4.1,excluded for insufficient strategy data,34,34,match
+4.1,excluded for population,15,15,match
+4.1,excluded as non-empirical,10,10,match
+4.1,excluded for no learner use of AI,9,9,match
+4.1,excluded as teacher-only,8,8,match
+4.1,excluded as retracted,4,4,match
+4.1,late reports,14,14,match
+4.1,late reports included,9,9,match
+4.1,late reports excluded,5,5,match
+4.1,report pairs checked for shared samples,79,79,match
+4.1,probable shared samples,1,1,match
+4.2,records in the Scopus map,223,223,match
+4.2,articles,206,206,match
+4.2,conference papers,17,17,match
+4.2,records of 2025 and 2026,183,183,match
+4.2,records with author keywords,218,218,match
+4.2,distinct terms after merging,703,703,match
+4.2,network terms,26,26,match
+4.2,network links,114,114,match
+4.2,links in two or more records,42,42,match
+4.2,degree of self-regulated learning,19,19,match
+4.2,records with self-regulated learning,25,25,match
+4.2,degree of L2 writing,13,13,match
+4.2,terms outside the simulated range,1,1,match
+4.3,cite both self-regulation and the narrow phrase,27,27,match
+4.3,cite self-regulation alone,108,108,match
+4.3,cite the narrow phrase alone,8,8,match
+4.3,cite neither,80,80,match
+4.4,personalisation in the title,1,1,match
+4.4,personalisation in title or abstract,25,25,match
+4.4,of these also self-regulation,16,16,match
+4.4,expanded rule in the title,6,6,match
+4.4,expanded rule in title or abstract,41,41,match
+4.4,SILL in title or abstract,4,4,match
+4.5,issue date 2026,60,60,match
+4.5,setting in China,36,36,match
+4.5,writing,64,64,match
+4.6,judge AI output,40,40,match
+4.6,judge AI output with recorded evidence,11,11,match
+4.6,check with a source beyond the tool,26,26,match
+4.6,accept output with little scrutiny,13,13,match
+4.6,accept with little scrutiny and also judge,12,12,match
+4.6,shape prompts,26,26,match
+4.6,plan or attempt before AI,10,10,match
+4.6,limit or avoid AI,13,13,match
+4.6,edit AI text to avoid detection,3,3,match
+4.6,closed questionnaires,47,47,match
+4.6,questionnaire items name AI,26,26,match
+4.6,results by subscale,27,27,match
+4.6,results by item,11,11,match
+4.6,results as total or composite only,9,9,match
+4.6,factor or measurement-model evidence,20,20,match
+4.6,questionnaires with items or results on checking AI output,7,7,match
+4.6,tailoring: no data located,48,48,match
+4.6,tailoring: learner directs,25,25,match
+4.6,tailoring: system adapts,11,11,match
+4.6,human-read reports included,7,7,match
+4.6,human-read reports with metacognitive strategies,6,6,match
+4.6,human-read reports with learners judging AI output,4,4,match
+4.7,recorded behaviour reported,25,25,match
+4.7,selective and uncritical uptake in the same task,5,5,match
+4.7,human-read reports with tests without AI,3,3,match
+4.8,core and both readers: metacognitive,82,82,match
+4.8,core and both readers: units,94,94,match
+4.8,core and both readers: assessed,13,13,match
+4.8,core and either reader: metacognitive,87,87,match
+4.8,core and either reader: units,100,100,match
+4.8,core and either reader: assessed,13,13,match
+4.8,core and all 18: metacognitive,92,92,match
+4.8,core and all 18: units,106,106,match
+4.8,core and all 18: assessed,14,14,match
+4.8,pair counted twice: metacognitive,77,77,match
+4.8,pair counted twice: units,89,89,match
+4.8,pair omitted: metacognitive,75,75,match
+4.8,pair omitted: units,87,87,match
+4.8,pair omitted: assessed,11,11,match
+4.8,core and late reports: metacognitive,84,84,match
+4.8,core and late reports: units,97,97,match
+4.8,core and late reports: assessed,12,12,match
+4.8,without mixed exposure and enrolment examples: assessed,9,9,match
+4.8,without machine translation: metacognitive,67,67,match
+4.8,without machine translation: units,76,76,match
+4.8,without machine translation: assessed,11,11,match

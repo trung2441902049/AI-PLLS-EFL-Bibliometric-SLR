@@ -1,0 +1,29 @@
+step,count
+Scopus records exported,224
+"Web of Science records exported, unique",173
+Duplicates removed by DOI,150
+Duplicates removed by bibliographic comparison,6
+Records screened,241
+Records excluded at title and abstract,80
+"  excluded, E1",10
+"  excluded, E2",15
+"  excluded, E3",8
+"  excluded, E4",34
+"  excluded, E5",9
+"  excluded, RET",4
+Reports sought and retrieved,161
+Reports in the main review,147
+Proposed exclusions (AI proposals),40
+"  proposed exclusion, E2",11
+"  proposed exclusion, E4",25
+"  proposed exclusion, E5",4
+Borderline reports,18
+Reports in the core analysis,89
+Study units in the core analysis,88
+Reports assessed later,14
+  read by human readers,11
+  included,9
+  excluded,5
+"  excluded later, E2",1
+"  excluded later, E3",1
+"  excluded later, E4",3
