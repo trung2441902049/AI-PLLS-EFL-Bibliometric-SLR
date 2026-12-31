@@ -1,0 +1,15 @@
+id,assessed_by,final_decision,code,metacognitive_strategies,learners_judge_AI_output,judgement_recorded_evidence,strategy_related_to_assessed_outcome,delayed_measure,unaided_language_measure,note
+S03,human reader,Include,,1,0,0,1,1,1,Only analysis located that relates AI users' strategies to unaided and delayed scores. The delayed result needs checking: the text and Table 4 give different significance.
+S06,human reader,Include,,1,1,1,0,0,0,
+S13,human reader,Include,,1,0,0,0,0,1,Conditions compared only.
+S52,two AI agents (thesis version),Include,,1,,,0,0,0,"AI proposal. No separate author decision is recorded. Read in a doctoral thesis released under CC BY-NC-ND 4.0, not in the journal version. Strategy questionnaire three weeks later, no language test afterwards. The two agents did not agree on whether learners judge AI output."
+S53,two AI agents (thesis version),Exclude,E4,,,,,,,The agents proposed inclusion. An author excluded it: the questionnaire gave a total score only.
+S75,human reader,Include,,1,1,1,0,1,1,Conditions compared only.
+S96,human reader,Exclude,E4,,,,,,,Total inventory score only.
+S100,human reader,Exclude,E3,,,,,,,Main study covered experts and teachers.
+S106,human reader,Exclude,E4,,,,,,,No learner strategy data.
+S109,human reader,Include,,0,0,0,0,0,0,Affective strategies only.
+S121,human reader,Include,,1,1,0,0,0,0,
+S125,"one AI assessment (ChatGPT), no second check",Include,,1,,,0,0,0,AI proposal. No separate author decision is recorded. Read from the journal website.
+S153,human reader,Include,,1,1,1,0,0,0,
+S223,human reader,Exclude,E2,,,,,,,The reader proposed inclusion. An author excluded it: university and language-institute learners without separate results.
