@@ -1,0 +1,13 @@
+item,count,note
+broad_query_scopus_records,919,development search
+broad_query_wos_records_unique,643,development search; 121 and 545 rows in two exports
+broad_query_distinct_records,1015,after DOI matching; above the limit of 250 set before the counts were seen
+scopus_records,224,final query
+wos_rows_2020_2024,36,final query
+wos_rows_2025_2026,144,final query
+wos_records_unique,173,seven accession numbers occur in both exports
+records_combined,397,224 + 173
+duplicates_by_doi,150,
+duplicates_by_bibliographic_comparison,6,five clusters; one pair lies within Scopus
+distinct_records,241,records screened
+scopus_records_after_duplicates,223,records in the bibliometric map

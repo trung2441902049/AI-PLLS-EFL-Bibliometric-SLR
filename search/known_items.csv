@@ -1,0 +1,20 @@
+item,set,doi,in_scopus,in_web_of_science,retrieved_by_broad_query,retrieved_by_final_query
+S11,benchmark,10.15858/engtea.79.3.202409.123,yes,no,yes,yes
+S13,benchmark,10.1016/j.system.2026.103970,yes,yes,yes,yes
+S42,benchmark,10.65961/AJELT-2026-3-002,yes,no,yes,yes
+S89,benchmark,10.1002/jcal.70171,yes,yes,yes,yes
+S90,benchmark,10.3390/educsci16101613,yes,yes,yes,yes
+M1,benchmark,10.1177/21582440261494288,yes,yes,yes,no
+M2,benchmark,10.1371/journal.pone.0344618,yes,yes,yes,yes
+M3,benchmark,10.1080/23311983.2026.2684795,yes,yes,yes,no
+X1,benchmark,10.25077/ar.12.3.368-382.2025,yes,no,yes,yes
+X2,benchmark,10.29140/ajal.2026.104824,yes,no,yes,yes
+S36,benchmark,10.1016/j.actpsy.2026.107105,yes,yes,yes,yes
+S47,benchmark,10.1002/jcal.70300,yes,yes,yes,yes
+X3,benchmark,10.1038/s41598-025-19118-z,yes,yes,yes,yes
+X4,benchmark,10.21315/apjee2026.41.1.7,yes,no,yes,no
+X5,benchmark,10.1515/iral-2026-0202,yes,yes,yes,no
+CH1,additional test,10.24093/awej/vol16no3.26,yes,yes,no,no
+CH2,additional test,10.1002/jcal.70294,yes,yes,no,no
+CH3,additional test,10.24093/awej/vol16no1.5,yes,yes,no,no
+CH4,additional test,10.1111/ijal.70288,yes,yes,no,no
